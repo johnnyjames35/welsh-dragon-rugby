@@ -213,10 +213,10 @@ let newSignings = {
     ],
     scarlets: [
       { name: 'Gareth Anscombe', position: 'Fly-half', from: 'Bayonne', note: 'Wales international' },
-      { name: 'Cullen Grace', position: 'Back-row/Lock', from: 'Crusaders', note: 'All Black, arrives November' },
+      { name: 'Cullen Grace', position: 'Back-row/Lock', from: 'Crusaders', note: 'All Black' },
       { name: 'Corey Domachowski', position: 'Prop', from: 'Cardiff Rugby', note: 'Wales international' },
       { name: 'Alex Groves', position: 'Lock', from: 'Stormers', note: '6ft 9in lock' },
-      { name: 'Tom Allen', position: 'Lock', from: 'Hurricanes', note: '6ft 6in lock, arrives November' }
+      { name: 'Tom Allen', position: 'Lock', from: 'Hurricanes', note: '6ft 6in lock' }
     ],
     cardiff: [
       { name: 'Scott Sio', position: 'Prop', from: 'Exeter Chiefs', note: 'Former Australia international' },
