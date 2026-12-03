@@ -1009,19 +1009,19 @@ function renderFixtures(games,cid){
 }
 function buildStandingsTable(standings,hl){
   const rows=standings.map((s,i)=>{
-    const tn=cleanName(s.team?.name||s.name||''),pos=s.position||(i+1),p=s.games?.played??s.played??'',w=s.games?.win?.total??s.won??'',l=s.games?.lose?.total??s.lost??'',pts=s.points??'',welsh=hl&&isWelsh(tn);
-    return`<tr class="${welsh?'welsh-row':''}"><td class="pos">${pos}</td><td>${tn}${welsh?'<span class="welsh-badge" style="margin-left:6px">WAL</span>':''}</td><td>${p}</td><td>${w}</td><td>${l}</td><td class="pts">${pts}</td></tr>`;
+    const tn=cleanName(s.team?.name||s.name||''),pos=s.position||(i+1),p=s.games?.played??s.played??'',w=s.games?.win?.total??s.won??'',l=s.games?.lose?.total??s.lost??'',dr=s.games?.draw?.total??s.drawn??'',pts=s.points??'',welsh=hl&&isWelsh(tn);
+    return`<tr class="${welsh?'welsh-row':''}"><td class="pos">${pos}</td><td>${tn}${welsh?'<span class="welsh-badge" style="margin-left:6px">WAL</span>':''}</td><td>${p}</td><td>${w}</td><td>${dr}</td><td>${l}</td><td class="pts">${pts}</td></tr>`;
   }).join('');
-  return`<table class="standings-table"><thead><tr><th>#</th><th>Team</th><th>P</th><th>W</th><th>L</th><th>Pts</th></tr></thead><tbody>${rows}</tbody></table>`;
+  return`<table class="standings-table"><thead><tr><th>#</th><th>Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>Pts</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 function buildWelshStandings(standings){
   const welsh=standings.filter(s=>isWelshRegion(s.team?.name||s.name||''));
   if(welsh.length===0)return buildStandingsTable(standings,true);
   const rows=welsh.map(s=>{
-    const tn=cleanName(s.team?.name||s.name||''),pos=s.position||'',p=s.games?.played??s.played??'',w=s.games?.win?.total??s.won??'',l=s.games?.lose?.total??s.lost??'',pts=s.points??'';
-    return`<tr class="welsh-row"><td class="pos">${pos}</td><td>${tn} <span class="welsh-badge" style="margin-left:4px">WAL</span></td><td>${p}</td><td>${w}</td><td>${l}</td><td class="pts">${pts}</td></tr>`;
+    const tn=cleanName(s.team?.name||s.name||''),pos=s.position||'',p=s.games?.played??s.played??'',w=s.games?.win?.total??s.won??'',l=s.games?.lose?.total??s.lost??'',dr=s.games?.draw?.total??s.drawn??'',pts=s.points??'';
+    return`<tr class="welsh-row"><td class="pos">${pos}</td><td>${tn} <span class="welsh-badge" style="margin-left:4px">WAL</span></td><td>${p}</td><td>${w}</td><td>${dr}</td><td>${l}</td><td class="pts">${pts}</td></tr>`;
   }).join('');
-  return`<table class="standings-table"><thead><tr><th>#</th><th>Team</th><th>P</th><th>W</th><th>L</th><th>Pts</th></tr></thead><tbody>${rows}</tbody></table>`;
+  return`<table class="standings-table"><thead><tr><th>#</th><th>Team</th><th>P</th><th>W</th><th>D</th><th>L</th><th>Pts</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 function extractStandings(data){
   if(!data||!data.response||data.response.length===0)return null;
@@ -1030,15 +1030,18 @@ function extractStandings(data){
   if(!s||s.length===0){if(Array.isArray(data.response[0]))s=data.response[0];}
   return(s&&s.length>0)?s:null;
 }
-// Hide the league table if the data feed returns an old Pro14-era table
-const URC_UNAVAILABLE='The live URC table is not available from our data feed at the moment. <a href="https://stats.unitedrugby.com/match-centre/table/2026-27" target="_blank" rel="noopener" style="color:#c9a84c;text-decoration:underline;">See the official URC table</a>.';
-function currentURC(d){const st=extractStandings(d);return st&&/pro ?14/i.test(st[0].stage||'')?{response:[]}:d;}
+// Date line under the URC table, so readers know how current it is
+function urcNote(d){
+  if(!d||!d.asOf)return'';
+  const late=new Date()>new Date(d.nextRound)?' Later results are not included yet.':'';
+  return'<div style="padding:10px 14px;font-size:12px;color:#ede8de;">Table after '+d.asOf+'.'+late+' <a href="https://stats.unitedrugby.com/match-centre/table/2026-27" target="_blank" rel="noopener" style="color:#e2c47a;text-decoration:underline;">Official URC table</a></div>';
+}
 function renderStandings(data,cid,hl=true,emptyMsg='No standings available'){const el=document.getElementById(cid);const st=extractStandings(data);if(!st){el.innerHTML='<div class="error">'+emptyMsg+'</div>';return;}el.innerHTML=buildStandingsTable(st,hl);}
 let urcData=null,snData=null;
 function switchStandings(pid,btn){
   btn.closest('.card').querySelectorAll('.switcher button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
   btn.closest('.card').querySelectorAll('.card-body').forEach(p=>p.style.display='none');document.getElementById(pid).style.display='block';
-  if(pid==='urc-full-side'&&urcData){const st=extractStandings(urcData);if(st)document.getElementById('urc-full-side').innerHTML=buildStandingsTable(st,true);}
+  if(pid==='urc-full-side'&&urcData){const st=extractStandings(urcData);if(st)document.getElementById('urc-full-side').innerHTML=buildStandingsTable(st,true)+urcNote(urcData);}
 }
 function switchSixNations(pid,btn){
   btn.closest('.card').querySelectorAll('.switcher button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
@@ -1081,12 +1084,12 @@ function showSection(name,e){
   document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));document.getElementById(name).classList.add('active');if(e&&e.target)e.target.classList.add('active');
   if(!loadedSections[name]){loadedSections[name]=true;
     if(name==='wales')loadFixtures('wales','wales-fixtures');if(name==='scarlets')loadFixtures('scarlets','scarlets-fixtures');if(name==='ospreys')loadFixtures('ospreys','ospreys-fixtures');if(name==='cardiff')loadFixtures('cardiff','cardiff-fixtures');if(name==='dragons')loadFixtures('dragons','dragons-fixtures');if(name==='wales-u20')loadFixtures('wales-u20','wales-u20-fixtures');if(name==='wales-women')loadFixtures('wales-women','wales-women-fixtures');
-    if(name==='tables'){fetch('/api/standings').then(r=>r.json()).then(d=>renderStandings(currentURC(d),'urc-full',true,URC_UNAVAILABLE));fetch('/api/sixnations').then(r=>r.json()).then(d=>renderStandings(d,'sixnations-full'));}
+    if(name==='tables'){fetch('/api/standings').then(r=>r.json()).then(d=>{renderStandings(d,'urc-full');document.getElementById('urc-full').insertAdjacentHTML('beforeend',urcNote(d));});fetch('/api/sixnations').then(r=>r.json()).then(d=>renderStandings(d,'sixnations-full'));}
   }
 }
 async function init(){
   const walesGames=await loadFixtures('wales','home-fixtures');setNextMatch(walesGames);loadFixtures('scarlets','region-fixtures');
-  fetch('/api/standings').then(r=>r.json()).then(raw=>{const d=currentURC(raw);urcData=d;const st=extractStandings(d);const urcEmptyMsg=URC_UNAVAILABLE;if(st){document.getElementById('urc-welsh').innerHTML=buildWelshStandings(st);document.getElementById('urc-full-side').innerHTML=buildStandingsTable(st,true);}else{document.getElementById('urc-welsh').innerHTML='<div class="error">'+urcEmptyMsg+'</div>';document.getElementById('urc-full-side').innerHTML='<div class="error">'+urcEmptyMsg+'</div>';}});
+  fetch('/api/standings').then(r=>r.json()).then(d=>{urcData=d;const st=extractStandings(d);if(st){document.getElementById('urc-welsh').innerHTML=buildWelshStandings(st)+urcNote(d);document.getElementById('urc-full-side').innerHTML=buildStandingsTable(st,true)+urcNote(d);}else{document.getElementById('urc-welsh').innerHTML=document.getElementById('urc-full-side').innerHTML='<div class="error">The URC table could not be loaded.</div>';}});
   fetch('/api/sixnations').then(r=>r.json()).then(d=>{snData=d;const st=extractStandings(d);if(st){document.getElementById('sn-current').innerHTML=buildStandingsTable(st,true);}else{document.getElementById('sn-current').innerHTML='<div class="error">No standings available</div>';}});
   fetch('/api/signings').then(r=>r.json()).then(d=>{
     document.getElementById('sign-ospreys').innerHTML=renderSigningsList(d.regions.ospreys);

@@ -55,11 +55,28 @@ app.get('/api/fixtures', async (req, res) => {
   } catch { res.json({ response: [] }); }
 });
 
-app.get('/api/standings', async (req, res) => {
-  try {
-    const data = await fetchAPI(`standings?league=${LEAGUE_IDS.urc}&season=${SEASON}`);
-    res.json(data || { response: [] });
-  } catch { res.json({ response: [] }); }
+// URC table is kept by hand: the data provider returns an old Pro14 table.
+// Update asOf, nextRound and the rows after each round (rows are in league order).
+const URC_TABLE = {
+  asOf: 'Round 5 (31 October 2026)',
+  nextRound: '2026-12-04T19:00:00Z', // first kick-off of the next round
+  rows: [ // team, played, won, drawn, lost, points difference, points
+    ['Glasgow Warriors',5,4,1,0,36,23], ['Bulls',5,4,0,1,108,21], ['Stormers',5,4,0,1,65,21], ['Sharks',5,4,0,1,33,19],
+    ['Edinburgh',5,4,0,1,28,19], ['Leinster',5,3,0,2,68,18], ['Cardiff Rugby',5,3,0,2,6,14], ['Dragons',5,2,1,2,9,14],
+    ['Ospreys',5,2,0,3,-35,11], ['Benetton',5,1,1,3,11,11], ['Connacht',5,2,0,3,-52,10], ['Munster',5,1,1,3,-20,10],
+    ['Lions',5,2,0,3,-55,9], ['Scarlets',5,1,0,4,-57,9], ['Ulster',5,0,2,3,-39,9], ['Zebre',5,0,0,5,-106,2]
+  ]
+};
+app.get('/api/standings', (req, res) => {
+  res.json({
+    asOf: URC_TABLE.asOf,
+    nextRound: URC_TABLE.nextRound,
+    response: [URC_TABLE.rows.map(([name, played, w, d, l, diff, points], i) => ({
+      position: i + 1, team: { name },
+      games: { played, win: { total: w }, draw: { total: d }, lose: { total: l } },
+      diff, points
+    }))]
+  });
 });
 
 app.get('/api/sixnations', async (req, res) => {
@@ -203,17 +220,17 @@ app.post('/api/admin/stars', (req, res) => {
 // ── NEW SIGNINGS 2026-27 ──────────────────────────────────────────────────────
 // Update via POST /api/admin/signings with secret key
 let newSignings = {
-  updatedDate: '2026-09-23',
+  updatedDate: '2026-12-03',
   regions: {
     ospreys: [
-      { name: 'Liam Wright', position: 'Back-row', from: 'Queensland Reds', note: 'Wallaby back-row & captain' },
-      { name: 'Lalakai Foketi', position: 'Centre', from: 'Chiefs', note: 'Current Wallaby centre' },
+      { name: 'Liam Wright', position: 'Back-row', from: 'Queensland Reds', note: 'Former Wallabies captain' },
+      { name: 'Lalakai Foketi', position: 'Centre', from: 'Chiefs', note: 'Australia international centre' },
       { name: 'Lawson Creighton', position: 'Fly-half', from: 'NSW Waratahs', note: 'Australia U20 international' },
       { name: 'Marika Koroibete', position: 'Wing', from: 'Panasonic Wild Knights (Japan)', note: '63-cap Wallaby, 2x John Eales Medal' }
     ],
     scarlets: [
       { name: 'Gareth Anscombe', position: 'Fly-half', from: 'Bayonne', note: 'Wales international' },
-      { name: 'Cullen Grace', position: 'Back-row/Lock', from: 'Crusaders', note: 'All Black' },
+      { name: 'Cullen Grace', position: 'Back-row/Lock', from: 'Crusaders', note: 'One-cap All Black, out injured after knee surgery' },
       { name: 'Corey Domachowski', position: 'Prop', from: 'Cardiff Rugby', note: 'Wales international' },
       { name: 'Alex Groves', position: 'Lock', from: 'Stormers', note: '6ft 9in lock' },
       { name: 'Tom Allen', position: 'Lock', from: 'Hurricanes', note: '6ft 6in lock' }
