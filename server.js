@@ -206,9 +206,12 @@ app.get('/api/stars', (req, res) => {
   res.json(starsOfWeek);
 });
 
+// Admin updates stay switched off unless ADMIN_SECRET is set on Railway. Never add a fallback value.
+const isAdmin = secret => Boolean(process.env.ADMIN_SECRET) && secret === process.env.ADMIN_SECRET;
+
 app.post('/api/admin/stars', (req, res) => {
   const { secret, stars, updatedDate } = req.body;
-  if (secret !== (process.env.ADMIN_SECRET || 'wdr-admin-2026')) {
+  if (!isAdmin(secret)) {
     return res.status(403).json({ error: 'Unauthorised' });
   }
   if (stars) starsOfWeek.stars = stars;
@@ -254,7 +257,7 @@ app.get('/api/signings', (req, res) => {
 
 app.post('/api/admin/signings', (req, res) => {
   const { secret, regions, updatedDate } = req.body;
-  if (secret !== (process.env.ADMIN_SECRET || 'wdr-admin-2026')) {
+  if (!isAdmin(secret)) {
     return res.status(403).json({ error: 'Unauthorised' });
   }
   if (regions) newSignings.regions = regions;
