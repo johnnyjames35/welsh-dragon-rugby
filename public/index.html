@@ -49,8 +49,10 @@
 
     /* NAV */
     nav { background: var(--navy-mid); display: flex; overflow-x: auto; border-top: 1px solid var(--border); }
-    nav button { color: var(--off-white); background: none; border: none; border-bottom: 3px solid transparent; padding: 12px 20px; font-size: 13px; font-family: 'DM Sans', sans-serif; font-weight: 600; cursor: pointer; white-space: nowrap; transition: all 0.2s; letter-spacing: 0.3px; }
-    nav button:hover { color: var(--gold-light); }
+    nav button, nav a { color: var(--off-white); background: none; border: none; border-bottom: 3px solid transparent; padding: 12px 20px; font-size: 13px; font-family: 'DM Sans', sans-serif; font-weight: 600; cursor: pointer; white-space: nowrap; transition: color 0.2s, border-color 0.2s; letter-spacing: 0.3px; }
+    nav a { display: flex; align-items: center; text-decoration: none; }
+    nav button:hover, nav a:hover { color: var(--gold-light); }
+    nav button:focus-visible, nav a:focus-visible { outline-offset: -3px; }
     nav button.active { opacity: 1; border-bottom-color: var(--gold); color: var(--gold-light); }
 
     /* ═══════════════════════════════════════
