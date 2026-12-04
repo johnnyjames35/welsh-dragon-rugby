@@ -16,3 +16,25 @@
   outline-offset: 2px;
   box-shadow: 0 0 0 2px var(--brand-navy);
 }
+
+nav a {
+  color: var(--brand-text-soft);
+  opacity: 1;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible,
+nav a.active,
+nav a[aria-current="page"] {
+  color: var(--brand-gold-light);
+}
+
+nav a.active,
+nav a[aria-current="page"] {
+  border-bottom-color: var(--brand-gold);
+}
+
+nav a:focus-visible {
+  outline-offset: -3px;
+}
