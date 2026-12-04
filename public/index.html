@@ -20,37 +20,37 @@
   <link rel="stylesheet" href="/features.css">
   <style>
     :root {
-      --green-deep:   #14472f;
-      --green-mid:    #1b5a3c;
-      --green-bright: #26784f;
-      --green-accent: #5cc08c;
-      --gold:         #c9a84c;
-      --gold-light:   #e2c47a;
+      --navy-deep:   var(--brand-navy);
+      --navy-mid:    var(--brand-navy-raised);
+      --navy-bright: var(--brand-slate);
+      --navy-accent: var(--brand-accent-soft);
+      --gold:         var(--brand-gold);
+      --gold-light:   var(--brand-gold-light);
       --red:          #b5132b;
-      --white:        #f8f5ee;
-      --off-white:    #ede8de;
-      --text-muted:   #a9cdb8;
-      --border:       rgba(201,168,76,0.2);
+      --white:        var(--brand-ivory);
+      --off-white:    var(--brand-text-soft);
+      --text-muted:   var(--brand-muted);
+      --border:       rgba(212,180,119,0.2);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { overflow-x: hidden; max-width: 100%; }
-    body { font-family: 'DM Sans', sans-serif; background: var(--green-deep); color: var(--white); min-height: 100vh; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--navy-deep); color: var(--white); min-height: 100vh; }
 
     /* HEADER */
-    header { background: var(--green-deep); border-bottom: 2px solid var(--gold); position: relative; overflow: hidden; }
+    header { background: var(--navy-deep); border-bottom: 2px solid var(--gold); position: relative; overflow: hidden; }
     header::before { display: none; }
     .header-top { display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; position: relative; }
     .logo { display: flex; align-items: center; gap: 16px; }
-    .logo-shield { width: 46px; height: 46px; border-radius: 8px; background: linear-gradient(135deg, var(--gold), var(--gold-light)); display: flex; align-items: center; justify-content: center; font-family: 'Cinzel', serif; font-size: 11px; font-weight: 900; color: var(--green-deep); letter-spacing: 1px; flex-shrink: 0; box-shadow: 0 2px 8px rgba(0,0,0,0.4); }
+    .logo-shield { width: 46px; height: 46px; border-radius: 8px; background: linear-gradient(135deg, var(--gold), var(--gold-light)); display: flex; align-items: center; justify-content: center; font-family: 'Cinzel', serif; font-size: 11px; font-weight: 900; color: var(--navy-deep); letter-spacing: 1px; flex-shrink: 0; box-shadow: 0 2px 8px rgba(0,0,0,0.4); }
     .logo-text h1 { font-family: 'Cinzel', serif; font-size: 22px; font-weight: 900; letter-spacing: 1px; color: var(--gold-light); line-height: 1.1; }
-    .logo-text p { font-size: 11px; color: var(--green-accent); margin-top: 3px; letter-spacing: 0.5px; }
+    .logo-text p { font-size: 11px; color: var(--navy-accent); margin-top: 3px; letter-spacing: 0.5px; }
     .header-tagline { font-family: 'Cinzel', serif; font-size: 13px; color: var(--gold); letter-spacing: 1px; }
     .header-flag-strip { height: 4px; background: linear-gradient(90deg, #fff 50%, #00A550 50%); opacity: 0.12; }
 
     /* NAV */
-    nav { background: var(--green-mid); display: flex; overflow-x: auto; border-top: 1px solid var(--border); }
-    nav button { color: var(--off-white); background: none; border: none; border-bottom: 3px solid transparent; padding: 12px 20px; font-size: 13px; font-family: 'DM Sans', sans-serif; font-weight: 600; cursor: pointer; white-space: nowrap; opacity: 0.6; transition: all 0.2s; letter-spacing: 0.3px; }
-    nav button:hover { opacity: 0.9; }
+    nav { background: var(--navy-mid); display: flex; overflow-x: auto; border-top: 1px solid var(--border); }
+    nav button { color: var(--off-white); background: none; border: none; border-bottom: 3px solid transparent; padding: 12px 20px; font-size: 13px; font-family: 'DM Sans', sans-serif; font-weight: 600; cursor: pointer; white-space: nowrap; transition: all 0.2s; letter-spacing: 0.3px; }
+    nav button:hover { color: var(--gold-light); }
     nav button.active { opacity: 1; border-bottom-color: var(--gold); color: var(--gold-light); }
 
     /* ═══════════════════════════════════════
@@ -58,8 +58,8 @@
     ═══════════════════════════════════════ */
     .ticker-wrap {
       position: relative;
-      background: linear-gradient(90deg, #091a10 0%, #0d2318 40%, #091a10 100%);
-      border-bottom: 1px solid rgba(201,168,76,0.25);
+      background: var(--brand-navy-shadow);
+      border-bottom: 1px solid rgba(212,180,119,0.25);
       height: 36px;
       overflow: hidden;
       /* fade edges */
@@ -76,11 +76,11 @@
     }
     .ticker-wrap::before {
       left: 0;
-      background: linear-gradient(90deg, #091a10 0%, transparent 100%);
+      background: linear-gradient(90deg, var(--brand-navy-shadow) 0%, transparent 100%);
     }
     .ticker-wrap::after {
       right: 0;
-      background: linear-gradient(270deg, #091a10 0%, transparent 100%);
+      background: linear-gradient(270deg, var(--brand-navy-shadow) 0%, transparent 100%);
     }
     .ticker-label {
       position: absolute;
@@ -95,7 +95,7 @@
       font-family: 'Cinzel', serif;
       font-size: 10px;
       font-weight: 900;
-      color: var(--green-deep);
+      color: var(--navy-deep);
       letter-spacing: 1.5px;
       text-transform: uppercase;
       white-space: nowrap;
@@ -140,7 +140,7 @@
       content: '·';
       position: absolute;
       right: 0;
-      color: rgba(201,168,76,0.3);
+      color: rgba(212,180,119,0.3);
       font-size: 18px;
     }
     .ticker-item {
@@ -149,7 +149,7 @@
     .ticker-link {
       cursor: pointer;
       text-decoration: underline;
-      text-decoration-color: rgba(201,168,76,0.4);
+      text-decoration-color: rgba(212,180,119,0.4);
       text-underline-offset: 3px;
     }
     .ticker-link:hover {
@@ -177,8 +177,8 @@
 
 
     /* CARDS */
-    .card { background: var(--green-mid); border-radius: 10px; overflow: hidden; margin-bottom: 20px; border: 1px solid var(--border); box-shadow: 0 4px 16px rgba(0,0,0,0.3); }
-    .card-header { background: linear-gradient(90deg, var(--green-bright), var(--green-mid)); padding: 12px 16px; font-size: 13px; font-weight: 600; display: flex; align-items: center; gap: 8px; color: var(--gold-light); border-bottom: 1px solid var(--border); letter-spacing: 0.3px; }
+    .card { background: var(--navy-mid); border-radius: 10px; overflow: hidden; margin-bottom: 20px; border: 1px solid var(--border); box-shadow: 0 4px 16px rgba(0,0,0,0.3); }
+    .card-header { background: linear-gradient(90deg, var(--navy-bright), var(--navy-mid)); padding: 12px 16px; font-size: 13px; font-weight: 600; display: flex; align-items: center; gap: 8px; color: var(--gold-light); border-bottom: 1px solid var(--border); letter-spacing: 0.3px; }
     .card-header .icon { font-size: 15px; }
     .card-body { padding: 0; }
 
@@ -194,87 +194,87 @@
     .fixture:hover { background: rgba(255,255,255,0.03); }
     .fixture-date { font-size: 11px; color: var(--text-muted); line-height: 1.4; }
     .fixture-home { font-size: 13px; font-weight: 600; color: var(--white); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .fixture-away { font-size: 12px; color: rgba(248,245,238,0.55); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .fixture-away { font-size: 12px; color: rgba(247,245,239,0.55); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .fixture-score-wrap { display: flex; justify-content: center; }
-    .fixture-score { background: var(--red); color: white; padding: 4px 8px; border-radius: 5px; font-size: 12px; font-weight: 700; text-align: center; white-space: nowrap; min-width: 60px; box-shadow: 0 1px 4px rgba(0,0,0,0.3); }
-    .fixture-score.upcoming { background: rgba(255,255,255,0.07); color: rgba(248,245,238,0.45); box-shadow: none; }
-    .fixture-comp { font-size: 10px; color: var(--green-accent); text-align: right; line-height: 1.4; }
-    .welsh-badge { display: inline-block; font-size: 9px; background: rgba(201,168,76,0.15); color: var(--gold); border: 1px solid rgba(201,168,76,0.3); border-radius: 3px; padding: 1px 4px; margin-left: 4px; vertical-align: middle; font-weight: 600; }
+    .fixture-score { background: var(--brand-gold); color: var(--brand-navy); padding: 4px 8px; border-radius: 5px; font-size: 12px; font-weight: 700; text-align: center; white-space: nowrap; min-width: 60px; box-shadow: 0 1px 4px rgba(0,0,0,0.3); }
+    .fixture-score.upcoming { background: rgba(255,255,255,0.07); color: rgba(247,245,239,0.45); box-shadow: none; }
+    .fixture-comp { font-size: 10px; color: var(--navy-accent); text-align: right; line-height: 1.4; }
+    .welsh-badge { display: inline-block; font-size: 9px; background: rgba(212,180,119,0.15); color: var(--gold); border: 1px solid rgba(212,180,119,0.3); border-radius: 3px; padding: 1px 4px; margin-left: 4px; vertical-align: middle; font-weight: 600; }
 
     /* STANDINGS */
     .standings-table { width: 100%; border-collapse: collapse; }
     .standings-table thead tr { background: rgba(0,0,0,0.2); border-bottom: 1px solid var(--border); }
-    .standings-table thead th { font-size: 10px; font-weight: 600; color: var(--green-accent); text-transform: uppercase; letter-spacing: 0.8px; padding: 8px 10px; text-align: center; }
+    .standings-table thead th { font-size: 10px; font-weight: 600; color: var(--navy-accent); text-transform: uppercase; letter-spacing: 0.8px; padding: 8px 10px; text-align: center; }
     .standings-table thead th:nth-child(2) { text-align: left; }
     .standings-table tbody tr { border-bottom: 1px solid rgba(255,255,255,0.04); transition: background 0.15s; }
     .standings-table tbody tr:last-child { border-bottom: none; }
     .standings-table tbody tr:hover { background: rgba(255,255,255,0.03); }
-    .standings-table tbody tr.welsh-row { background: rgba(201,168,76,0.06); border-left: 3px solid var(--gold); }
+    .standings-table tbody tr.welsh-row { background: rgba(212,180,119,0.06); border-left: 3px solid var(--gold); }
     .standings-table tbody td { padding: 8px 10px; font-size: 12px; text-align: center; color: var(--off-white); }
     .standings-table tbody td:nth-child(2) { text-align: left; font-weight: 600; color: var(--white); }
     .standings-table tbody td.pts { font-weight: 700; color: var(--gold); font-size: 13px; }
     .standings-table tbody td.pos { color: var(--text-muted); font-size: 11px; font-weight: 600; }
 
     /* NEXT MATCH */
-    .next-match { background: linear-gradient(135deg, #0f3524 0%, #0a2318 60%, #1a2a10 100%); border: 1px solid var(--border); border-radius: 10px; padding: 24px 20px; margin-bottom: 22px; text-align: center; box-shadow: 0 4px 20px rgba(0,0,0,0.4); position: relative; overflow: hidden; }
-    .next-match .label { font-size: 10px; color: var(--green-accent); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 12px; font-weight: 600; font-family: 'DM Sans', sans-serif; }
+    .next-match { background: linear-gradient(135deg, var(--brand-navy-raised) 0%, var(--brand-navy) 60%, var(--brand-slate) 100%); border: 1px solid var(--border); border-radius: 10px; padding: 24px 20px; margin-bottom: 22px; text-align: center; box-shadow: 0 4px 20px rgba(0,0,0,0.4); position: relative; overflow: hidden; }
+    .next-match .label { font-size: 10px; color: var(--navy-accent); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 12px; font-weight: 600; font-family: 'DM Sans', sans-serif; }
     .next-match .teams { font-family: 'Cinzel', serif; font-size: 19px; font-weight: 700; color: var(--white); margin-bottom: 8px; line-height: 1.3; }
     .next-match .no-match { font-family: 'DM Sans', sans-serif; font-size: 15px; font-weight: 500; color: var(--text-muted); margin-bottom: 0; }
     .next-match .detail { font-size: 12px; color: var(--text-muted); font-family: 'DM Sans', sans-serif; }
-    .next-match .countdown { font-family: 'Cinzel', serif; font-size: 36px; font-weight: 900; margin-top: 14px; color: var(--gold); text-shadow: 0 0 20px rgba(201,168,76,0.35); }
-    .next-match .countdown-label { font-size: 10px; color: var(--green-accent); letter-spacing: 2px; text-transform: uppercase; margin-top: 2px; font-family: 'DM Sans', sans-serif; }
+    .next-match .countdown { font-family: 'Cinzel', serif; font-size: 36px; font-weight: 900; margin-top: 14px; color: var(--gold); text-shadow: 0 0 20px rgba(212,180,119,0.35); }
+    .next-match .countdown-label { font-size: 10px; color: var(--navy-accent); letter-spacing: 2px; text-transform: uppercase; margin-top: 2px; font-family: 'DM Sans', sans-serif; }
 
     /* TEAM TABS */
     .team-tabs { display: flex; gap: 6px; flex-wrap: wrap; padding: 14px 16px 4px; }
-    .team-tab { padding: 5px 14px; border-radius: 20px; border: 1.5px solid rgba(255,255,255,0.12); background: transparent; font-size: 12px; font-family: 'DM Sans', sans-serif; cursor: pointer; transition: all 0.2s; color: rgba(248,245,238,0.6); font-weight: 500; }
+    .team-tab { padding: 5px 14px; border-radius: 20px; border: 1.5px solid rgba(255,255,255,0.12); background: transparent; font-size: 12px; font-family: 'DM Sans', sans-serif; cursor: pointer; transition: all 0.2s; color: rgba(247,245,239,0.6); font-weight: 500; }
     .team-tab:hover { border-color: var(--gold); color: var(--gold-light); }
-    .team-tab.active { background: var(--gold); border-color: var(--gold); color: var(--green-deep); font-weight: 700; }
+    .team-tab.active { background: var(--gold); border-color: var(--gold); color: var(--navy-deep); font-weight: 700; }
     #region-fixtures { padding-top: 8px; }
 
     /* SECTION HERO */
-    .section-hero { background: linear-gradient(135deg, var(--green-bright), var(--green-deep)); border: 1px solid var(--border); border-radius: 10px; padding: 20px 24px; margin-bottom: 20px; display: flex; align-items: center; gap: 16px; }
+    .section-hero { background: linear-gradient(135deg, var(--navy-bright), var(--navy-deep)); border: 1px solid var(--border); border-radius: 10px; padding: 20px 24px; margin-bottom: 20px; display: flex; align-items: center; gap: 16px; }
     .section-hero h2 { font-family: 'Cinzel', serif; font-size: 20px; font-weight: 700; color: var(--gold-light); }
-    .section-hero p { font-size: 12px; color: var(--green-accent); margin-top: 3px; }
+    .section-hero p { font-size: 12px; color: var(--navy-accent); margin-top: 3px; }
 
     /* EDITORIAL INTRO */
-    .editorial-intro { background: var(--green-mid); border: 1px solid var(--border); border-left: 4px solid var(--gold); border-radius: 0 10px 10px 0; padding: 18px 22px; margin-bottom: 20px; font-size: 14px; line-height: 1.8; color: var(--off-white); }
+    .editorial-intro { background: var(--navy-mid); border: 1px solid var(--border); border-left: 4px solid var(--gold); border-radius: 0 10px 10px 0; padding: 18px 22px; margin-bottom: 20px; font-size: 14px; line-height: 1.8; color: var(--off-white); }
 
     /* MISC */
     .loading { text-align: center; padding: 30px; color: var(--text-muted); font-size: 13px; }
-    .error { text-align: center; padding: 20px; color: #d4173a; font-size: 13px; }
+    .error { text-align: center; padding: 20px; color: #ffb3bd; font-size: 13px; }
     .section { display: none; }
     .section.active { display: block; }
 
     /* FOOTER */
-    footer { background: var(--green-deep); border-top: 1px solid var(--border); color: var(--text-muted); text-align: center; padding: 24px 16px; font-size: 12px; margin-top: 40px; }
-    footer a { color: var(--green-accent); }
+    footer { background: var(--navy-deep); border-top: 1px solid var(--border); color: var(--text-muted); text-align: center; padding: 24px 16px; font-size: 12px; margin-top: 40px; }
+    footer a { color: var(--navy-accent); }
     .footer-dragon { font-size: 28px; display: block; margin-bottom: 10px; opacity: 0.5; }
     ::-webkit-scrollbar { width: 6px; height: 6px; }
-    ::-webkit-scrollbar-track { background: var(--green-deep); }
-    ::-webkit-scrollbar-thumb { background: var(--green-accent); border-radius: 3px; }
+    ::-webkit-scrollbar-track { background: var(--navy-deep); }
+    ::-webkit-scrollbar-thumb { background: var(--navy-accent); border-radius: 3px; }
 
     /* NATIONS */
-    .nations-banner { background: linear-gradient(135deg, #1c3d63 0%, #175a3a 55%, #3a2a1c 100%); border: 2px solid var(--gold); border-radius: 12px; padding: 20px; margin-bottom: 22px; position: relative; overflow: hidden; box-shadow: 0 6px 24px rgba(0,0,0,0.5), 0 0 40px rgba(201,168,76,0.08); }
+    .nations-banner { background: linear-gradient(135deg, var(--brand-slate), var(--brand-navy)); border: 2px solid var(--gold); border-radius: 12px; padding: 20px; margin-bottom: 22px; position: relative; overflow: hidden; box-shadow: 0 6px 24px rgba(0,0,0,0.5), 0 0 40px rgba(212,180,119,0.08); }
     .nations-banner::before { content: '🌍'; position: absolute; right: -10px; top: -10px; font-size: 100px; opacity: 0.05; pointer-events: none; }
     .nations-banner-header { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
-    .nations-badge { background: var(--gold); color: var(--green-deep); font-size: 9px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; padding: 3px 8px; border-radius: 4px; font-family: 'DM Sans', sans-serif; white-space: nowrap; }
+    .nations-badge { background: var(--gold); color: var(--navy-deep); font-size: 9px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; padding: 3px 8px; border-radius: 4px; font-family: 'DM Sans', sans-serif; white-space: nowrap; }
     .nations-live-badge { background: var(--red); color: white; font-size: 9px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; padding: 3px 8px; border-radius: 4px; font-family: 'DM Sans', sans-serif; animation: pulse 2s infinite; }
     @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.6} }
     .nations-title { font-family: 'Cinzel', serif; font-size: 18px; font-weight: 900; color: var(--gold-light); line-height: 1.2; margin-bottom: 4px; }
     .nations-subtitle { font-size: 11px; color: var(--text-muted); margin-bottom: 16px; letter-spacing: 0.3px; }
     .nations-fixtures { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; margin-bottom: 14px; }
-    .nations-fixture { background: rgba(255,255,255,0.04); border: 1px solid rgba(201,168,76,0.15); border-radius: 8px; padding: 10px 12px; display: flex; flex-direction: column; gap: 3px; transition: background 0.15s; }
+    .nations-fixture { background: rgba(255,255,255,0.04); border: 1px solid rgba(212,180,119,0.15); border-radius: 8px; padding: 10px 12px; display: flex; flex-direction: column; gap: 3px; transition: background 0.15s; }
     .nations-fixture:hover { background: rgba(255,255,255,0.07); }
-    .nations-fixture.next-up { border-color: var(--gold); background: rgba(201,168,76,0.08); }
+    .nations-fixture.next-up { border-color: var(--gold); background: rgba(212,180,119,0.08); }
     .nations-fixture.played { opacity: 0.85; }
     .nations-fixture-date { font-size: 10px; color: var(--text-muted); font-family: 'DM Sans', sans-serif; }
     .nations-fixture-match { font-size: 12px; font-weight: 600; color: var(--white); font-family: 'DM Sans', sans-serif; }
     .nations-fixture-match span { color: var(--gold); }
     .nations-fixture-venue { font-size: 10px; color: var(--text-muted); }
-    .nations-fixture-time { font-size: 10px; color: var(--green-accent); font-weight: 600; }
+    .nations-fixture-time { font-size: 10px; color: var(--navy-accent); font-weight: 600; }
     .nations-next-label { font-size: 9px; color: var(--gold); font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 2px; }
     .nations-divider { display: flex; align-items: center; gap: 8px; margin: 10px 0 8px; font-size: 10px; color: var(--text-muted); letter-spacing: 1px; text-transform: uppercase; font-weight: 600; }
-    .nations-divider::before, .nations-divider::after { content: ''; flex: 1; height: 1px; background: rgba(201,168,76,0.2); }
+    .nations-divider::before, .nations-divider::after { content: ''; flex: 1; height: 1px; background: rgba(212,180,119,0.2); }
 
     /* ATMOSPHERIC SIDE EDGES */
     body::before, body::after {
@@ -339,15 +339,16 @@
     .poll-band { max-width: 1120px; margin: 32px auto; padding: 0 16px; }
 
     /* ── QUIZ BAND ── */
-    .quiz-band { background: radial-gradient(circle at top, #0f3524 0%, #0a2318 58%); padding: 28px 0 48px; }
+    .quiz-band { background: radial-gradient(circle at top, var(--brand-navy-raised) 0%, var(--brand-navy) 58%); padding: 28px 0 48px; }
     .quiz-band-inner { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
 
     /* ── STARS / NEWS / ADS BAND ── */
-    .feature-section-dark { background: radial-gradient(circle at top, #0f3524 0%, #0a2318 58%); padding: 28px 0 48px; }
+    .feature-section-dark { background: radial-gradient(circle at top, var(--brand-navy-raised) 0%, var(--brand-navy) 58%); padding: 28px 0 48px; }
     .feature-section { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
-    .next-match a { color: #e2c47a; display: block; margin-top: 6px; }
-    #urc-welsh .error, #urc-full-side .error, #urc-full .error { color: #ede8de; }
+    .next-match a { color: var(--brand-gold-light); display: block; margin-top: 6px; }
+    #urc-welsh .error, #urc-full-side .error, #urc-full .error { color: var(--brand-text-soft); }
   </style>
+  <link rel="stylesheet" href="/theme.css">
 </head>
 <body>
 
@@ -414,7 +415,7 @@
 <!-- MATCH-DAY EMAIL SIGN-UP STRIP -->
 <section class="wdr-strip" id="matchday-signup" aria-label="Wales match-day emails">
   <style>
-    .wdr-strip { background: linear-gradient(135deg, var(--green-mid), var(--green-deep)); border-bottom: 1px solid var(--border); padding: 14px 20px; }
+    .wdr-strip { background: linear-gradient(135deg, var(--navy-mid), var(--navy-deep)); border-bottom: 1px solid var(--border); padding: 14px 20px; }
     .wdr-strip-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
     .wdr-strip-text { flex: 1 1 280px; min-width: 0; }
     .wdr-strip-title { font-family: 'Cinzel', serif; font-size: 16px; font-weight: 700; color: var(--gold-light); margin-bottom: 2px; }
@@ -423,7 +424,7 @@
     .wdr-strip .row { display: flex; gap: 8px; }
     .wdr-strip input[type=email] { flex: 1 1 auto; min-width: 0; padding: 11px 13px; font-size: 16px; font-family: 'DM Sans', sans-serif; border-radius: 6px; border: 1px solid var(--border); background: rgba(0,0,0,0.25); color: var(--white); }
     .wdr-strip input[type=email]::placeholder { color: var(--text-muted); }
-    .wdr-strip button { flex: 0 0 auto; padding: 11px 20px; font-size: 14px; font-weight: 700; font-family: 'DM Sans', sans-serif; border: none; border-radius: 6px; background: var(--gold); color: var(--green-deep); cursor: pointer; white-space: nowrap; }
+    .wdr-strip button { flex: 0 0 auto; padding: 11px 20px; font-size: 14px; font-weight: 700; font-family: 'DM Sans', sans-serif; border: none; border-radius: 6px; background: var(--gold); color: var(--navy-deep); cursor: pointer; white-space: nowrap; }
     .wdr-strip button:disabled { opacity: 0.6; cursor: default; }
     .wdr-strip fieldset { display: none; border: none; margin: 8px 0 0; }
     .wdr-strip form.engaged fieldset { display: block; }
@@ -516,7 +517,7 @@
   <div id="home" class="section active">
     <div class="grid">
       <div>
-        <a href="wales-women.html" style="display:block;text-decoration:none;background:linear-gradient(135deg,var(--green-mid),var(--green-deep));border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:16px 20px;margin-bottom:18px;">
+        <a href="wales-women.html" style="display:block;text-decoration:none;background:linear-gradient(135deg,var(--navy-mid),var(--navy-deep));border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:16px 20px;margin-bottom:18px;">
           <div style="font-family:'Cinzel',serif;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:6px;">Wales Women</div>
           <div style="font-family:'Cinzel',serif;font-size:17px;font-weight:700;color:var(--gold-light);margin-bottom:4px;">Japan tour results and 2027 Six Nations fixtures</div>
           <div style="font-size:13px;color:var(--off-white);line-height:1.5;">Results, squad news and the 2027 Women's Six Nations fixtures in one place &rarr;</div>
@@ -706,7 +707,7 @@
   <div id="wales-women" class="section">
     <div class="section-hero"><div class="flag-sm">🐉</div><div><h2>Wales Women</h2><p>Fixtures &amp; results — current season</p></div></div>
     <div class="editorial-intro">Wales Women turned a corner in autumn 2026 under Sean Lynn, winning three of their four Tests, including a first win in 14 months and a 2-0 series win in Japan. It followed a winless 2026 Six Nations. Next up is the 2027 Women's Six Nations, starting against England on Saturday 10 April.</div>
-    <a href="wales-women.html" style="display:block;text-decoration:none;background:rgba(201,168,76,0.06);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:14px 18px;margin-bottom:20px;color:var(--gold-light);font-weight:600;font-size:15px;">Wales Women hub: next match, results, 2027 Six Nations fixtures and squad news &rarr;</a>
+    <a href="wales-women.html" style="display:block;text-decoration:none;background:rgba(212,180,119,0.06);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:14px 18px;margin-bottom:20px;color:var(--gold-light);font-weight:600;font-size:15px;">Wales Women hub: next match, results, 2027 Six Nations fixtures and squad news &rarr;</a>
     <div class="card">
       <div class="card-header"><span class="icon">🏉</span> Wales Women — all fixtures &amp; results</div>
       <div class="card-body" id="wales-women-fixtures"><div class="loading">Loading...</div></div>
@@ -758,71 +759,71 @@
 <div class="quiz-band">
   <div class="quiz-band-inner">
 
-    <section style="text-align:center;padding:34px 18px;background:linear-gradient(145deg,rgba(15,53,36,0.96),rgba(10,35,24,0.94));border:1px solid rgba(201,168,76,0.45);border-radius:24px;box-shadow:0 20px 50px rgba(0,0,0,0.28);margin-bottom:22px;">
-      <span style="display:inline-block;color:#e2c47a;border:1px solid rgba(226,196,122,0.55);border-radius:999px;padding:5px 14px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;font-size:0.78rem;margin-bottom:12px;">Welsh Rugby Stories</span>
-      <h2 style="color:#c9a84c;margin:0 0 10px;font-size:clamp(2rem,5vw,3.8rem);line-height:1.05;font-family:'Cinzel',serif;">The Ultimate Welsh Rugby Fan Quiz</h2>
-      <p style="max-width:720px;margin:0 auto;color:#ede8de;font-size:1.05rem;">Start steady, finish like a proper rugby brain. Enter your fan nickname, take the mixed Welsh rugby quiz, and see where you land on the supporters table.</p>
+    <section style="text-align:center;padding:34px 18px;background:linear-gradient(145deg,rgba(28,53,74,0.96),rgba(16,40,63,0.94));border:1px solid rgba(212,180,119,0.45);border-radius:24px;box-shadow:0 20px 50px rgba(0,0,0,0.28);margin-bottom:22px;">
+      <span style="display:inline-block;color:var(--brand-gold-light);border:1px solid rgba(236,208,154,0.55);border-radius:999px;padding:5px 14px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;font-size:0.78rem;margin-bottom:12px;">Welsh Rugby Stories</span>
+      <h2 style="color:var(--brand-gold);margin:0 0 10px;font-size:clamp(2rem,5vw,3.8rem);line-height:1.05;font-family:'Cinzel',serif;">The Ultimate Welsh Rugby Fan Quiz</h2>
+      <p style="max-width:720px;margin:0 auto;color:var(--brand-text-soft);font-size:1.05rem;">Start steady, finish like a proper rugby brain. Enter your fan nickname, take the mixed Welsh rugby quiz, and see where you land on the supporters table.</p>
     </section>
 
-    <section id="wrsStartPanel" style="background:rgba(15,53,36,0.94);border:1px solid rgba(42,122,80,0.72);border-radius:20px;padding:22px;margin-bottom:18px;box-shadow:0 12px 34px rgba(0,0,0,0.18);">
-      <h2 style="color:#c9a84c;margin-top:0;font-family:'Cinzel',serif;">Are you ready?</h2>
-      <p style="color:#ede8de;">This quiz gets harder as you go: Wales basics, Six Nations moments, club rugby, Lions links, and proper old-school Welsh rugby knowledge.</p>
+    <section id="wrsStartPanel" style="background:rgba(28,53,74,0.94);border:1px solid rgba(103,133,158,0.72);border-radius:20px;padding:22px;margin-bottom:18px;box-shadow:0 12px 34px rgba(0,0,0,0.18);">
+      <h2 style="color:var(--brand-gold);margin-top:0;font-family:'Cinzel',serif;">Are you ready?</h2>
+      <p style="color:var(--brand-text-soft);">This quiz gets harder as you go: Wales basics, Six Nations moments, club rugby, Lions links, and proper old-school Welsh rugby knowledge.</p>
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px;">
-        <div style="background:rgba(10,35,24,0.72);border:1px solid rgba(201,168,76,0.28);border-radius:16px;padding:16px;"><strong style="display:block;color:#e2c47a;margin-bottom:4px;">20 Questions</strong><span style="color:#ede8de;">Mixed difficulty from easy to expert.</span></div>
-        <div style="background:rgba(10,35,24,0.72);border:1px solid rgba(201,168,76,0.28);border-radius:16px;padding:16px;"><strong style="display:block;color:#e2c47a;margin-bottom:4px;">Fan Table</strong><span style="color:#ede8de;">Your nickname and score appear at the end.</span></div>
-        <div style="background:rgba(10,35,24,0.72);border:1px solid rgba(201,168,76,0.28);border-radius:16px;padding:16px;"><strong style="display:block;color:#e2c47a;margin-bottom:4px;">Personal Best</strong><span style="color:#ede8de;">Challenge yourself and improve your score on this device.</span></div>
+        <div style="background:rgba(16,40,63,0.72);border:1px solid rgba(212,180,119,0.28);border-radius:16px;padding:16px;"><strong style="display:block;color:var(--brand-gold-light);margin-bottom:4px;">20 Questions</strong><span style="color:var(--brand-text-soft);">Mixed difficulty from easy to expert.</span></div>
+        <div style="background:rgba(16,40,63,0.72);border:1px solid rgba(212,180,119,0.28);border-radius:16px;padding:16px;"><strong style="display:block;color:var(--brand-gold-light);margin-bottom:4px;">Fan Table</strong><span style="color:var(--brand-text-soft);">Your nickname and score appear at the end.</span></div>
+        <div style="background:rgba(16,40,63,0.72);border:1px solid rgba(212,180,119,0.28);border-radius:16px;padding:16px;"><strong style="display:block;color:var(--brand-gold-light);margin-bottom:4px;">Personal Best</strong><span style="color:var(--brand-text-soft);">Challenge yourself and improve your score on this device.</span></div>
       </div>
       <div style="display:grid;grid-template-columns:1fr 1fr auto;gap:12px;align-items:end;margin-top:20px;">
-        <div><label style="display:block;color:#e2c47a;font-weight:700;margin-bottom:6px;">Your name</label><input id="wrsFanName" type="text" placeholder="Example: John" maxlength="30" style="width:100%;padding:13px 14px;border-radius:12px;border:1px solid rgba(226,196,122,0.45);background:#0a2318;color:#f8f5ee;font-size:1rem;outline:none;" /></div>
-        <div><label style="display:block;color:#e2c47a;font-weight:700;margin-bottom:6px;">Fan nickname</label><input id="wrsNickname" type="text" placeholder="Example: The Cwtch Crusher" maxlength="30" style="width:100%;padding:13px 14px;border-radius:12px;border:1px solid rgba(226,196,122,0.45);background:#0a2318;color:#f8f5ee;font-size:1rem;outline:none;" /></div>
-        <button onclick="wrsStartQuiz()" style="cursor:pointer;border:0;border-radius:12px;padding:13px 18px;background:linear-gradient(135deg,#c9a84c,#e2c47a);color:#0a2318;font-weight:900;font-size:1rem;">Start Quiz</button>
+        <div><label style="display:block;color:var(--brand-gold-light);font-weight:700;margin-bottom:6px;">Your name</label><input id="wrsFanName" type="text" placeholder="Example: John" maxlength="30" style="width:100%;padding:13px 14px;border-radius:12px;border:1px solid rgba(236,208,154,0.45);background:var(--brand-navy);color:var(--brand-ivory);font-size:1rem;" /></div>
+        <div><label style="display:block;color:var(--brand-gold-light);font-weight:700;margin-bottom:6px;">Fan nickname</label><input id="wrsNickname" type="text" placeholder="Example: The Cwtch Crusher" maxlength="30" style="width:100%;padding:13px 14px;border-radius:12px;border:1px solid rgba(236,208,154,0.45);background:var(--brand-navy);color:var(--brand-ivory);font-size:1rem;" /></div>
+        <button onclick="wrsStartQuiz()" style="cursor:pointer;border:0;border-radius:12px;padding:13px 18px;background:linear-gradient(135deg,var(--brand-gold),var(--brand-gold-light));color:var(--brand-navy);font-weight:900;font-size:1rem;">Start Quiz</button>
       </div>
-      <p style="color:#5a7a65;font-size:0.9rem;margin-top:12px;">Note: this simple version saves scores only in the visitor's browser.</p>
+      <p style="color:var(--brand-muted);font-size:0.9rem;margin-top:12px;">Note: this simple version saves scores only in the visitor's browser.</p>
     </section>
 
-    <section id="wrsQuizPanel" style="display:none;background:rgba(15,53,36,0.94);border:1px solid rgba(42,122,80,0.72);border-radius:20px;padding:22px;margin-bottom:18px;">
+    <section id="wrsQuizPanel" style="display:none;background:rgba(28,53,74,0.94);border:1px solid rgba(103,133,158,0.72);border-radius:20px;padding:22px;margin-bottom:18px;">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;flex-wrap:wrap;gap:12px;">
-        <span id="wrsDiffBadge" style="display:inline-flex;align-items:center;background:rgba(181,19,43,0.22);color:#f8f5ee;border:1px solid rgba(181,19,43,0.7);border-radius:999px;padding:6px 12px;font-weight:800;">Easy</span>
-        <strong id="wrsScoreText" style="color:#f8f5ee;">Score: 0</strong>
+        <span id="wrsDiffBadge" style="display:inline-flex;align-items:center;background:rgba(212,180,119,0.22);color:var(--brand-ivory);border:1px solid rgba(212,180,119,0.7);border-radius:999px;padding:6px 12px;font-weight:800;">Easy</span>
+        <strong id="wrsScoreText" style="color:var(--brand-ivory);">Score: 0</strong>
       </div>
-      <div style="width:100%;background:rgba(10,35,24,0.75);border-radius:999px;overflow:hidden;border:1px solid rgba(42,122,80,0.8);height:12px;margin-bottom:20px;">
-        <div id="wrsProgressFill" style="height:100%;background:linear-gradient(90deg,#1a5c3a,#c9a84c);width:0%;transition:width 0.25s ease;"></div>
+      <div style="width:100%;background:rgba(16,40,63,0.75);border-radius:999px;overflow:hidden;border:1px solid rgba(103,133,158,0.8);height:12px;margin-bottom:20px;">
+        <div id="wrsProgressFill" style="height:100%;background:linear-gradient(90deg,var(--brand-slate),var(--brand-gold));width:0%;transition:width 0.25s ease;"></div>
       </div>
-      <p id="wrsQuestionText" style="font-size:clamp(1.25rem,3vw,1.8rem);color:#f8f5ee;font-weight:900;margin:0 0 16px;"></p>
+      <p id="wrsQuestionText" style="font-size:clamp(1.25rem,3vw,1.8rem);color:var(--brand-ivory);font-weight:900;margin:0 0 16px;"></p>
       <div id="wrsAnswers" style="display:grid;gap:10px;"></div>
-      <div id="wrsFeedback" style="display:none;margin-top:14px;padding:14px;border-radius:14px;background:rgba(10,35,24,0.72);border-left:5px solid #c9a84c;color:#ede8de;"></div>
-      <div style="margin-top:18px;"><button id="wrsNextBtn" onclick="wrsNextQuestion()" style="display:none;cursor:pointer;border:0;border-radius:12px;padding:13px 18px;background:linear-gradient(135deg,#c9a84c,#e2c47a);color:#0a2318;font-weight:900;font-size:1rem;">Next Question</button></div>
+      <div id="wrsFeedback" style="display:none;margin-top:14px;padding:14px;border-radius:14px;background:rgba(16,40,63,0.72);border-left:5px solid var(--brand-gold);color:var(--brand-text-soft);"></div>
+      <div style="margin-top:18px;"><button id="wrsNextBtn" onclick="wrsNextQuestion()" style="display:none;cursor:pointer;border:0;border-radius:12px;padding:13px 18px;background:linear-gradient(135deg,var(--brand-gold),var(--brand-gold-light));color:var(--brand-navy);font-weight:900;font-size:1rem;">Next Question</button></div>
     </section>
 
-    <section id="wrsResultPanel" style="display:none;background:rgba(15,53,36,0.94);border:1px solid rgba(42,122,80,0.72);border-radius:20px;padding:22px;margin-bottom:18px;">
-      <h2 style="color:#c9a84c;margin-top:0;font-family:'Cinzel',serif;">Final Whistle</h2>
-      <p id="wrsResultLine" style="color:#ede8de;"></p>
-      <div id="wrsFinalScore" style="font-size:clamp(2.5rem,8vw,5rem);color:#c9a84c;margin:8px 0;font-weight:900;line-height:1;"></div>
-      <p id="wrsRankMsg" style="color:#ede8de;"></p>
-      <div style="background:linear-gradient(145deg,rgba(201,168,76,0.18),rgba(181,19,43,0.16));border:1px solid rgba(226,196,122,0.62);border-radius:18px;padding:18px;margin-top:16px;">
-        <h3 style="color:#e2c47a;margin-top:0;">Your Next Challenge</h3>
-        <p style="color:#ede8de;"><strong>Can you beat your personal best next time?</strong></p>
-        <p style="color:#ede8de;">Your scores stay in this browser. The quiz is just for fun and does not award prizes.</p>
+    <section id="wrsResultPanel" style="display:none;background:rgba(28,53,74,0.94);border:1px solid rgba(103,133,158,0.72);border-radius:20px;padding:22px;margin-bottom:18px;">
+      <h2 style="color:var(--brand-gold);margin-top:0;font-family:'Cinzel',serif;">Final Whistle</h2>
+      <p id="wrsResultLine" style="color:var(--brand-text-soft);"></p>
+      <div id="wrsFinalScore" style="font-size:clamp(2.5rem,8vw,5rem);color:var(--brand-gold);margin:8px 0;font-weight:900;line-height:1;"></div>
+      <p id="wrsRankMsg" style="color:var(--brand-text-soft);"></p>
+      <div style="background:linear-gradient(145deg,rgba(212,180,119,0.18),rgba(52,77,98,0.45));border:1px solid rgba(236,208,154,0.62);border-radius:18px;padding:18px;margin-top:16px;">
+        <h3 style="color:var(--brand-gold-light);margin-top:0;">Your Next Challenge</h3>
+        <p style="color:var(--brand-text-soft);"><strong>Can you beat your personal best next time?</strong></p>
+        <p style="color:var(--brand-text-soft);">Your scores stay in this browser. The quiz is just for fun and does not award prizes.</p>
       </div>
       <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;">
-        <button onclick="wrsRestartQuiz()" style="cursor:pointer;border:0;border-radius:12px;padding:13px 18px;background:linear-gradient(135deg,#c9a84c,#e2c47a);color:#0a2318;font-weight:900;font-size:1rem;">Try Again</button>
-        <button onclick="wrsClearScores()" style="cursor:pointer;border:1px solid rgba(226,196,122,0.35);border-radius:12px;padding:13px 18px;background:#1a5c3a;color:#f8f5ee;font-weight:900;font-size:1rem;">Clear This Browser's Table</button>
+        <button onclick="wrsRestartQuiz()" style="cursor:pointer;border:0;border-radius:12px;padding:13px 18px;background:linear-gradient(135deg,var(--brand-gold),var(--brand-gold-light));color:var(--brand-navy);font-weight:900;font-size:1rem;">Try Again</button>
+        <button onclick="wrsClearScores()" style="cursor:pointer;border:1px solid rgba(236,208,154,0.35);border-radius:12px;padding:13px 18px;background:var(--brand-slate);color:var(--brand-ivory);font-weight:900;font-size:1rem;">Clear This Browser's Table</button>
       </div>
     </section>
 
-    <section style="background:rgba(15,53,36,0.94);border:1px solid rgba(42,122,80,0.72);border-radius:20px;padding:22px;margin-bottom:18px;">
-      <h2 style="color:#c9a84c;margin-top:0;font-family:'Cinzel',serif;">Supporters Table</h2>
-      <p style="color:#ede8de;">Fan nicknames and scores appear here after each completed quiz.</p>
+    <section style="background:rgba(28,53,74,0.94);border:1px solid rgba(103,133,158,0.72);border-radius:20px;padding:22px;margin-bottom:18px;">
+      <h2 style="color:var(--brand-gold);margin-top:0;font-family:'Cinzel',serif;">Supporters Table</h2>
+      <p style="color:var(--brand-text-soft);">Fan nicknames and scores appear here after each completed quiz.</p>
       <table style="width:100%;border-collapse:collapse;margin-top:12px;">
         <thead><tr>
-          <th style="padding:12px 10px;text-align:left;border-bottom:1px solid rgba(42,122,80,0.55);color:#e2c47a;background:rgba(10,35,24,0.88);font-size:0.92rem;text-transform:uppercase;letter-spacing:0.04em;">Rank</th>
-          <th style="padding:12px 10px;text-align:left;border-bottom:1px solid rgba(42,122,80,0.55);color:#e2c47a;background:rgba(10,35,24,0.88);font-size:0.92rem;text-transform:uppercase;letter-spacing:0.04em;">Fan Nickname</th>
-          <th style="padding:12px 10px;text-align:left;border-bottom:1px solid rgba(42,122,80,0.55);color:#e2c47a;background:rgba(10,35,24,0.88);font-size:0.92rem;text-transform:uppercase;letter-spacing:0.04em;">Score</th>
-          <th style="padding:12px 10px;text-align:left;border-bottom:1px solid rgba(42,122,80,0.55);color:#e2c47a;background:rgba(10,35,24,0.88);font-size:0.92rem;text-transform:uppercase;letter-spacing:0.04em;">Date</th>
+          <th style="padding:12px 10px;text-align:left;border-bottom:1px solid rgba(103,133,158,0.55);color:var(--brand-gold-light);background:rgba(16,40,63,0.88);font-size:0.92rem;text-transform:uppercase;letter-spacing:0.04em;">Rank</th>
+          <th style="padding:12px 10px;text-align:left;border-bottom:1px solid rgba(103,133,158,0.55);color:var(--brand-gold-light);background:rgba(16,40,63,0.88);font-size:0.92rem;text-transform:uppercase;letter-spacing:0.04em;">Fan Nickname</th>
+          <th style="padding:12px 10px;text-align:left;border-bottom:1px solid rgba(103,133,158,0.55);color:var(--brand-gold-light);background:rgba(16,40,63,0.88);font-size:0.92rem;text-transform:uppercase;letter-spacing:0.04em;">Score</th>
+          <th style="padding:12px 10px;text-align:left;border-bottom:1px solid rgba(103,133,158,0.55);color:var(--brand-gold-light);background:rgba(16,40,63,0.88);font-size:0.92rem;text-transform:uppercase;letter-spacing:0.04em;">Date</th>
         </tr></thead>
         <tbody id="wrsLeaderboard"></tbody>
       </table>
-      <p style="color:#5a7a65;font-size:0.9rem;margin-top:12px;">Scores are saved only in this browser; this is not a shared competition leaderboard.</p>
+      <p style="color:var(--brand-muted);font-size:0.9rem;margin-top:12px;">Scores are saved only in this browser; this is not a shared competition leaderboard.</p>
     </section>
 
   </div>
@@ -906,8 +907,8 @@
       const btn=document.createElement('button');
       btn.textContent=ans;
       btn.style.cssText='text-align:left;background:rgba(10,35,24,0.72);color:#f8f5ee;border:1px solid rgba(42,122,80,0.8);font-weight:800;padding:15px;border-radius:12px;cursor:pointer;width:100%;font-size:1rem;';
-      btn.onmouseover=()=>btn.style.borderColor='#c9a84c';
-      btn.onmouseout=()=>btn.style.borderColor='rgba(42,122,80,0.8)';
+      btn.onmouseover=()=>btn.style.borderColor='var(--brand-gold)';
+      btn.onmouseout=()=>btn.style.borderColor='rgba(103,133,158,0.8)';
       btn.onclick=()=>wrsChoose(i,btn);
       answers.appendChild(btn);
     });
@@ -969,7 +970,7 @@
         <p class="feature-subheading">Latest from BBC Sport Rugby</p>
         <div id="news-container"></div>
       </div>
-      <div style="position:sticky;top:20px;display:flex;flex-direction:column;gap:20px;"><div style="background:rgba(201,168,76,0.06);border:1px solid rgba(201,168,76,0.25);border-radius:12px;padding:18px 20px;"><p style="font-family:'DM Sans',sans-serif;font-size:0.8rem;letter-spacing:0.06em;text-transform:uppercase;color:#c9a84c;margin:0 0 10px;">Explore</p><a href="wales-autumn-2026-fixtures.html" style="display:block;color:#e6efe9;text-decoration:none;font-family:'DM Sans',sans-serif;font-size:0.92rem;padding:6px 0;border-bottom:1px solid rgba(201,168,76,0.12);">Wales autumn 2026 fixtures</a><a href="wales-women.html" style="display:block;color:#e6efe9;text-decoration:none;font-family:'DM Sans',sans-serif;font-size:0.92rem;padding:6px 0;border-bottom:1px solid rgba(201,168,76,0.12);">Wales Women hub</a><a href="players.html" style="display:block;color:#e6efe9;text-decoration:none;font-family:'DM Sans',sans-serif;font-size:0.92rem;padding:6px 0;border-bottom:1px solid rgba(201,168,76,0.12);">Wales player profiles</a><a href="young-talent.html" style="display:block;color:#e6efe9;text-decoration:none;font-family:'DM Sans',sans-serif;font-size:0.92rem;padding:6px 0;border-bottom:1px solid rgba(201,168,76,0.12);">Young talent to watch</a><a href="nations-cup-squad.html" style="display:block;color:#e6efe9;text-decoration:none;font-family:'DM Sans',sans-serif;font-size:0.92rem;padding:6px 0;border-bottom:1px solid rgba(201,168,76,0.12);">Nations Championship squad</a><a href="wales-women-six-nations-2027.html" style="display:block;color:#e6efe9;text-decoration:none;font-family:'DM Sans',sans-serif;font-size:0.92rem;padding:6px 0;border-bottom:1px solid rgba(201,168,76,0.12);">Women's Six Nations 2027 guide</a><a href="articles.html" style="display:block;color:#e6efe9;text-decoration:none;font-family:'DM Sans',sans-serif;font-size:0.92rem;padding:6px 0;border-bottom:1px solid rgba(201,168,76,0.12);">All articles</a></div><div style="background:rgba(201,168,76,0.06);border:1px solid rgba(201,168,76,0.25);border-radius:12px;padding:18px 20px;"><p style="font-family:'DM Sans',sans-serif;font-size:0.8rem;letter-spacing:0.06em;text-transform:uppercase;color:#c9a84c;margin:0 0 10px;">About this site</p><p style="font-family:'DM Sans',sans-serif;font-size:0.88rem;line-height:1.55;color:#cfdcd3;margin:0 0 8px;">Welsh Dragon Rugby is an independent fan site by John James, a lifelong Welsh rugby supporter. We publish original match previews, reports, player profiles and opinion on Wales, the four regions and the women's game.</p><p style="font-family:'DM Sans',sans-serif;font-size:0.88rem;line-height:1.55;margin:0;"><a href="about.html" style="color:#c9a84c;">About us</a> &middot; <a href="contact.html" style="color:#c9a84c;">Contact</a></p></div>
+      <div style="position:sticky;top:20px;display:flex;flex-direction:column;gap:20px;"><div style="background:rgba(212,180,119,0.06);border:1px solid rgba(212,180,119,0.25);border-radius:12px;padding:18px 20px;"><p style="font-family:'DM Sans',sans-serif;font-size:0.8rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--brand-gold);margin:0 0 10px;">Explore</p><a href="wales-autumn-2026-fixtures.html" style="display:block;color:var(--brand-ivory);text-decoration:none;font-family:'DM Sans',sans-serif;font-size:0.92rem;padding:6px 0;border-bottom:1px solid rgba(212,180,119,0.12);">Wales autumn 2026 fixtures</a><a href="wales-women.html" style="display:block;color:var(--brand-ivory);text-decoration:none;font-family:'DM Sans',sans-serif;font-size:0.92rem;padding:6px 0;border-bottom:1px solid rgba(212,180,119,0.12);">Wales Women hub</a><a href="players.html" style="display:block;color:var(--brand-ivory);text-decoration:none;font-family:'DM Sans',sans-serif;font-size:0.92rem;padding:6px 0;border-bottom:1px solid rgba(212,180,119,0.12);">Wales player profiles</a><a href="young-talent.html" style="display:block;color:var(--brand-ivory);text-decoration:none;font-family:'DM Sans',sans-serif;font-size:0.92rem;padding:6px 0;border-bottom:1px solid rgba(212,180,119,0.12);">Young talent to watch</a><a href="nations-cup-squad.html" style="display:block;color:var(--brand-ivory);text-decoration:none;font-family:'DM Sans',sans-serif;font-size:0.92rem;padding:6px 0;border-bottom:1px solid rgba(212,180,119,0.12);">Nations Championship squad</a><a href="wales-women-six-nations-2027.html" style="display:block;color:var(--brand-ivory);text-decoration:none;font-family:'DM Sans',sans-serif;font-size:0.92rem;padding:6px 0;border-bottom:1px solid rgba(212,180,119,0.12);">Women's Six Nations 2027 guide</a><a href="articles.html" style="display:block;color:var(--brand-ivory);text-decoration:none;font-family:'DM Sans',sans-serif;font-size:0.92rem;padding:6px 0;border-bottom:1px solid rgba(212,180,119,0.12);">All articles</a></div><div style="background:rgba(212,180,119,0.06);border:1px solid rgba(212,180,119,0.25);border-radius:12px;padding:18px 20px;"><p style="font-family:'DM Sans',sans-serif;font-size:0.8rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--brand-gold);margin:0 0 10px;">About this site</p><p style="font-family:'DM Sans',sans-serif;font-size:0.88rem;line-height:1.55;color:var(--brand-text-soft);margin:0 0 8px;">Welsh Dragon Rugby is an independent fan site by John James, a lifelong Welsh rugby supporter. We publish original match previews, reports, player profiles and opinion on Wales, the four regions and the women's game.</p><p style="font-family:'DM Sans',sans-serif;font-size:0.88rem;line-height:1.55;margin:0;"><a href="about.html" style="color:var(--brand-gold);">About us</a> &middot; <a href="contact.html" style="color:var(--brand-gold);">Contact</a></p></div>
       </div>
     </div>
   </div>
@@ -977,11 +978,11 @@
 
 <script src="/features.js"></script>
 
-<footer style="background:#0a2318;border-top:1px solid rgba(201,168,76,0.2);color:#5a7a65;text-align:center;padding:24px 16px;font-size:12px;margin-top:40px;">
+<footer style="background:var(--brand-navy);border-top:1px solid rgba(212,180,119,0.2);color:var(--brand-muted);text-align:center;padding:24px 16px;font-size:12px;margin-top:40px;">
   <img src="wales-flag.png.png" alt="Welsh Dragon" style="width:48px;height:30px;object-fit:cover;border-radius:4px;opacity:0.5;display:block;margin:0 auto 10px;" />
-  <p>Welsh Dragon Rugby &copy; 2026 &nbsp;|&nbsp; Data: API-Sports &nbsp;|&nbsp; <a href="/cdn-cgi/l/email-protection#d6beb3babab996a1b3baa5beb2a4b7b1b9b8a4a3b1b4aff8b5b9f8a3bd" style="color:#c9a84c;"><span class="__cf_email__" data-cfemail="d9b1bcb5b5b699aebcb5aab1bdabb8beb6b7abacbebba0f7bab6f7acb2">[email&#160;protected]</span></a></p>
+  <p>Welsh Dragon Rugby &copy; 2026 &nbsp;|&nbsp; Data: API-Sports &nbsp;|&nbsp; <a href="/cdn-cgi/l/email-protection#d6beb3babab996a1b3baa5beb2a4b7b1b9b8a4a3b1b4aff8b5b9f8a3bd" style="color:var(--brand-gold);"><span class="__cf_email__" data-cfemail="d9b1bcb5b5b699aebcb5aab1bdabb8beb6b7abacbebba0f7bab6f7acb2">[email&#160;protected]</span></a></p>
   <p style="margin-top:5px;">Independent fan site — not affiliated with the Welsh Rugby Union, the Welsh regions or World Rugby.</p>
-<p style="margin-top:5px;"><a href="privacy-policy.html" style="color:#c9a84c;">Privacy Policy</a> &middot; <a href="terms.html" style="color:#c9a84c;">Terms of Service</a> &middot; <a href="cookie-policy.html" style="color:#c9a84c;">Cookie Policy</a></p>
+<p style="margin-top:5px;"><a href="privacy-policy.html" style="color:var(--brand-gold);">Privacy Policy</a> &middot; <a href="terms.html" style="color:var(--brand-gold);">Terms of Service</a> &middot; <a href="cookie-policy.html" style="color:var(--brand-gold);">Cookie Policy</a></p>
   <p style="margin-top:5px;">Celebrating Welsh rugby — Wales · Scarlets · Ospreys · Cardiff Rugby · Dragons</p>
 </footer>
 
@@ -1034,7 +1035,7 @@ function extractStandings(data){
 function urcNote(d){
   if(!d||!d.asOf)return'';
   const late=new Date()>new Date(d.nextRound)?' Later results are not included yet.':'';
-  return'<div style="padding:10px 14px;font-size:12px;color:#ede8de;">Table after '+d.asOf+'.'+late+' <a href="https://stats.unitedrugby.com/match-centre/table/2026-27" target="_blank" rel="noopener" style="color:#e2c47a;text-decoration:underline;">Official URC table</a></div>';
+  return'<div style="padding:10px 14px;font-size:12px;color:var(--brand-text-soft);">Table after '+d.asOf+'.'+late+' <a href="https://stats.unitedrugby.com/match-centre/table/2026-27" target="_blank" rel="noopener" style="color:var(--brand-gold-light);text-decoration:underline;">Official URC table</a></div>';
 }
 function renderStandings(data,cid,hl=true,emptyMsg='No standings available'){const el=document.getElementById(cid);const st=extractStandings(data);if(!st){el.innerHTML='<div class="error">'+emptyMsg+'</div>';return;}el.innerHTML=buildStandingsTable(st,hl);}
 let urcData=null,snData=null;
@@ -1054,10 +1055,10 @@ function switchSignings(pid,btn){
 function renderSigningsList(players){
   if(!players||players.length===0)return'<div class="error">No signings listed yet</div>';
   return '<div style="display:flex;flex-direction:column;gap:10px;padding:14px 16px;">'+players.map(p=>
-    '<div style="border-bottom:1px solid rgba(201,168,76,0.12);padding-bottom:8px;">'+
-    '<div style="color:#f8f5ee;font-family:\'DM Sans\',sans-serif;font-size:14px;font-weight:600;">'+p.name+'</div>'+
-    '<div style="color:#8fae9a;font-family:\'DM Sans\',sans-serif;font-size:12px;margin-top:2px;">'+p.position+' · from '+p.from+'</div>'+
-    '<div style="color:#a9cdb8;font-family:\'DM Sans\',sans-serif;font-size:11px;margin-top:2px;">'+p.note+'</div>'+
+    '<div style="border-bottom:1px solid rgba(212,180,119,0.12);padding-bottom:8px;">'+
+    '<div style="color:var(--brand-ivory);font-family:\'DM Sans\',sans-serif;font-size:14px;font-weight:600;">'+p.name+'</div>'+
+    '<div style="color:var(--brand-muted);font-family:\'DM Sans\',sans-serif;font-size:12px;margin-top:2px;">'+p.position+' · from '+p.from+'</div>'+
+    '<div style="color:var(--brand-muted);font-family:\'DM Sans\',sans-serif;font-size:11px;margin-top:2px;">'+p.note+'</div>'+
     '</div>'
   ).join('')+'</div>';
 }

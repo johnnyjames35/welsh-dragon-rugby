@@ -18,22 +18,22 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --green-dark: #0d2b1e;
-    --green-mid: #133828;
-    --green-light: #1a4d34;
-    --green-card: #0f3022;
-    --gold: #c9a84c;
-    --gold-light: #e2c47a;
-    --gold-dim: #8a6f2e;
+    --navy-dark: var(--brand-navy);
+    --navy-mid: var(--brand-navy-raised);
+    --navy-light: var(--brand-slate);
+    --navy-card: var(--brand-navy-raised);
+    --gold: var(--brand-gold);
+    --gold-light: var(--brand-gold-light);
+    --gold-dim: var(--brand-gold);
     --text: #e8e8e8;
-    --text-muted: #7a9e8a;
-    --border: #1e4a30;
+    --text-muted: var(--brand-muted);
+    --border: var(--brand-slate);
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
   body {
-    background: var(--green-dark);
+    background: var(--navy-dark);
     color: var(--text);
     font-family: 'DM Sans', sans-serif;
     font-weight: 300;
@@ -43,7 +43,7 @@
   /* ── HERO ── */
   .hero {
     position: relative;
-    background: linear-gradient(160deg, #051a0e 0%, #0d2b1e 40%, #133828 100%);
+    background: linear-gradient(160deg, var(--brand-navy-shadow) 0%, var(--brand-navy) 40%, var(--brand-navy-raised) 100%);
     padding: 60px 20px 50px;
     text-align: center;
     overflow: hidden;
@@ -61,7 +61,7 @@
   .hero-badge {
     display: inline-block;
     background: var(--gold);
-    color: #0d2b1e;
+    color: var(--brand-navy);
     font-family: 'Cinzel', serif;
     font-size: 0.65rem;
     font-weight: 700;
@@ -109,7 +109,7 @@
 
   /* ── HEADLINES ── */
   .headlines {
-    background: var(--green-mid);
+    background: var(--navy-mid);
     border-bottom: 1px solid var(--border);
     padding: 30px 20px;
   }
@@ -129,14 +129,14 @@
     gap: 12px;
   }
   .headline-item {
-    background: var(--green-dark);
+    background: var(--navy-dark);
     border: 1px solid var(--border);
     border-left: 3px solid var(--gold);
     padding: 12px 15px;
     border-radius: 3px;
     font-size: 0.82rem;
     line-height: 1.5;
-    color: #b0c8ba;
+    color: var(--brand-muted);
   }
   .headline-item strong {
     color: var(--gold-light);
@@ -172,7 +172,7 @@
   .filter-btn.active {
     background: var(--gold);
     border-color: var(--gold);
-    color: #0d2b1e;
+    color: var(--brand-navy);
     font-weight: 700;
   }
 
@@ -208,7 +208,7 @@
 
   /* ── PLAYER CARD ── */
   .player-card {
-    background: var(--green-card);
+    background: var(--navy-card);
     border: 1px solid var(--border);
     border-radius: 8px;
     padding: 24px 16px 18px;
@@ -222,11 +222,11 @@
   }
   .player-card:hover {
     border-color: var(--gold-dim);
-    background: var(--green-mid);
+    background: var(--navy-mid);
     transform: translateY(-3px);
   }
   .player-card:hover .player-name { color: var(--gold-light); }
-  .player-card.uncapped { border-color: #2a4a20; }
+  .player-card.uncapped { border-color: var(--brand-slate); }
   .player-card.uncapped:hover { border-color: var(--gold); }
 
   .card-arrow {
@@ -260,7 +260,7 @@
     position: absolute;
     top: 9px; right: 9px;
     background: var(--gold);
-    color: #0d2b1e;
+    color: var(--brand-navy);
     font-size: 0.5rem;
     font-weight: 700;
     letter-spacing: 1px;
@@ -314,7 +314,7 @@
     padding-top: 9px;
     letter-spacing: 0.5px;
   }
-  .player-club span { color: #c0d8c8; font-weight: 500; }
+  .player-club span { color: var(--brand-text-soft); font-weight: 500; }
 
   /* ── CLUB BADGES ── */
   .club-badge {
@@ -323,7 +323,7 @@
     margin: 10px auto 8px;
     border-radius: 50%;
     border: 1px solid var(--gold);
-    background: linear-gradient(160deg, var(--green-dark), var(--green-mid));
+    background: linear-gradient(160deg, var(--navy-dark), var(--navy-mid));
     color: var(--gold-light);
     display: flex;
     align-items: center;
@@ -332,13 +332,13 @@
     font-size: 0.58rem;
     font-weight: 900;
     letter-spacing: 1px;
-    box-shadow: 0 0 12px rgba(201,168,76,0.12);
+    box-shadow: 0 0 12px rgba(212,180,119,0.12);
   }
-  .club-badge.ospreys    { border-color: #c9a84c; color: #e2c47a; }
+  .club-badge.ospreys    { border-color: var(--brand-gold); color: var(--brand-gold-light); }
   .club-badge.cardiff    { border-color: #7aa7d9; color: #b9d6ff; }
   .club-badge.scarlets   { border-color: #d94848; color: #ffb3b3; }
-  .club-badge.dragons    { border-color: #e2c47a; color: #e2c47a; }
-  .club-badge.exeter     { border-color: #c9a84c; color: #e2c47a; }
+  .club-badge.dragons    { border-color: var(--brand-gold-light); color: var(--brand-gold-light); }
+  .club-badge.exeter     { border-color: var(--brand-gold); color: var(--brand-gold-light); }
   .club-badge.gloucester { border-color: #d94848; color: #ffb3b3; }
   .club-badge.leicester  { border-color: #7fbf7f; color: #b7e6b7; }
   .club-badge.harlequins { border-color: #b58cff; color: #d9c6ff; }
@@ -363,7 +363,7 @@
     padding: 0 20px;
   }
   .captain-box {
-    background: var(--green-mid);
+    background: var(--navy-mid);
     border: 1px solid var(--border);
     border-left: 4px solid var(--gold);
     border-radius: 4px;
@@ -377,7 +377,7 @@
     text-transform: uppercase;
     margin-bottom: 10px;
   }
-  .captain-box p { font-size: 0.85rem; color: #a0b8a8; line-height: 1.7; }
+  .captain-box p { font-size: 0.85rem; color: var(--brand-muted); line-height: 1.7; }
   .captain-box p span { color: var(--gold-light); font-weight: 600; }
 
   /* ── FOOTER ── */
@@ -416,12 +416,12 @@
   .wdr-title-line { flex: 1; height: 1px; background: var(--border); }
 
   .wdr-profile-intro {
-    background: var(--green-mid);
+    background: var(--navy-mid);
     border: 1px solid var(--border);
     border-left: 4px solid var(--gold);
     border-radius: 6px;
     padding: 16px 18px;
-    color: #a0b8a8;
+    color: var(--brand-muted);
     font-size: 0.88rem;
     line-height: 1.6;
     margin-bottom: 20px;
@@ -448,7 +448,7 @@
   .wdr-profile-tab.active {
     background: var(--gold);
     border-color: var(--gold);
-    color: var(--green-dark);
+    color: var(--navy-dark);
   }
   .wdr-profile-grid {
     display: grid;
@@ -456,7 +456,7 @@
     gap: 16px;
   }
   .wdr-profile-card {
-    background: var(--green-card);
+    background: var(--navy-card);
     border: 1px solid var(--border);
     border-radius: 10px;
     padding: 18px 16px;
@@ -468,14 +468,14 @@
   .wdr-profile-card:hover {
     transform: translateY(-3px);
     border-color: var(--gold-dim);
-    background: var(--green-mid);
+    background: var(--navy-mid);
   }
   .wdr-profile-card.uncapped { border-color: var(--gold-dim); }
   .wdr-new-badge {
     position: absolute;
     top: 10px; right: 10px;
     background: var(--gold);
-    color: var(--green-dark);
+    color: var(--navy-dark);
     font-size: 0.52rem;
     font-weight: 800;
     letter-spacing: 1px;
@@ -525,7 +525,7 @@
     margin-bottom: 12px;
   }
   .wdr-meta-box {
-    background: rgba(5, 26, 14, 0.45);
+    background: rgba(10,27,44,0.45);
     border: 1px solid var(--border);
     border-radius: 6px;
     padding: 8px;
@@ -539,7 +539,7 @@
     margin-bottom: 3px;
   }
   .wdr-meta-value { color: var(--gold-light); font-size: 0.78rem; font-weight: 700; }
-  .wdr-profile-summary { color: #a0b8a8; font-size: 0.82rem; line-height: 1.55; }
+  .wdr-profile-summary { color: var(--brand-muted); font-size: 0.82rem; line-height: 1.55; }
   .wdr-profile-link {
     margin-top: 12px;
     color: var(--gold);
@@ -563,14 +563,14 @@
   .wdr-modal-card {
     max-width: 680px;
     margin: 45px auto;
-    background: var(--green-mid);
+    background: var(--navy-mid);
     border: 1px solid var(--gold-dim);
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 20px 60px rgba(0,0,0,0.45);
   }
   .wdr-modal-head {
-    background: linear-gradient(160deg, #051a0e 0%, #0d2b1e 45%, #133828 100%);
+    background: linear-gradient(160deg, var(--brand-navy-shadow) 0%, var(--brand-navy) 45%, var(--brand-navy-raised) 100%);
     padding: 24px;
     border-bottom: 1px solid var(--border);
     position: relative;
@@ -610,7 +610,7 @@
     margin-bottom: 20px;
   }
   .wdr-modal-stat {
-    background: var(--green-dark);
+    background: var(--navy-dark);
     border: 1px solid var(--border);
     border-radius: 7px;
     padding: 11px;
@@ -636,7 +636,7 @@
     text-transform: uppercase;
     margin: 18px 0 7px;
   }
-  .wdr-modal-copy p { color: #b0c8ba; font-size: 0.9rem; line-height: 1.7; }
+  .wdr-modal-copy p { color: var(--brand-muted); font-size: 0.9rem; line-height: 1.7; }
 
   @media (max-width: 600px) {
     .player-grid { grid-template-columns: repeat(2, 1fr); }
@@ -646,6 +646,7 @@
     .hero-stats { gap: 25px; }
   }
 </style>
+  <link rel="stylesheet" href="/theme.css">
 </head>
 <body>
 
@@ -676,7 +677,7 @@
 </div>
 
 <!-- FILTER TABS -->
-<div style="max-width:1100px;margin:18px auto 0;padding:0 20px;"><div style="background:var(--green-mid);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:4px;padding:14px 18px;font-size:.82rem;color:#a0b8a8;line-height:1.6;">Steve Tandy named this 39-man squad on 20 October 2026 for Wales' three Nations Championship Tests at home to Japan, New Zealand and Australia in November. Caps are the latest confirmed totals and ages are as at October 2026. Tap any player for their profile.</div></div>
+<div style="max-width:1100px;margin:18px auto 0;padding:0 20px;"><div style="background:var(--navy-mid);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:4px;padding:14px 18px;font-size:.82rem;color:var(--brand-muted);line-height:1.6;">Steve Tandy named this 39-man squad on 20 October 2026 for Wales' three Nations Championship Tests at home to Japan, New Zealand and Australia in November. Caps are the latest confirmed totals and ages are as at October 2026. Tap any player for their profile.</div></div>
 
 <div class="filter-bar">
   <button class="filter-btn active" onclick="filterCards('all', this)">All Players</button>
@@ -687,7 +688,7 @@
 
 <!-- FORWARDS -->
 <div class="squad-section" id="sec-forwards">
-  <p style="max-width:900px;margin:20px auto;padding:14px 18px;border:1px solid rgba(201,168,76,0.35);border-left:3px solid #c9a84c;"><strong>Update, 3 December 2026:</strong> The Nations Championship is over and Wales <a href="nations-championship-2026-final-placings.html" style="color:#c9a84c;text-decoration:underline;">finished ninth</a>. This page records the November squad as named.</p>
+  <p style="max-width:900px;margin:20px auto;padding:14px 18px;border:1px solid rgba(212,180,119,0.35);border-left:3px solid var(--brand-gold);"><strong>Update, 3 December 2026:</strong> The Nations Championship is over and Wales <a href="nations-championship-2026-final-placings.html" style="color:var(--brand-gold);text-decoration:underline;">finished ninth</a>. This page records the November squad as named.</p>
 <div class="section-header"><span>🏉 Forwards</span><div class="section-line"></div></div>
   <div class="player-grid">
 
@@ -1352,9 +1353,9 @@
   wdrRenderProfiles('all');
 </script>
 
-<footer style="background:#0a2318;border-top:1px solid rgba(201,168,76,0.2);color:#5a7a65;text-align:center;padding:24px 16px;font-size:12px;margin-top:40px;">
+<footer style="background:var(--brand-navy);border-top:1px solid rgba(212,180,119,0.2);color:var(--brand-muted);text-align:center;padding:24px 16px;font-size:12px;margin-top:40px;">
   <p>Welsh Dragon Rugby &copy; 2026</p>
-  <p style="margin-top:5px;"><a href="privacy-policy.html" style="color:#c9a84c;">Privacy Policy</a> &middot; <a href="terms.html" style="color:#c9a84c;">Terms of Service</a> &middot; <a href="cookie-policy.html" style="color:#c9a84c;">Cookie Policy</a> &middot; <a href="about.html" style="color:#c9a84c;">About</a> &middot; <a href="contact.html" style="color:#c9a84c;">Contact</a></p>
+  <p style="margin-top:5px;"><a href="privacy-policy.html" style="color:var(--brand-gold);">Privacy Policy</a> &middot; <a href="terms.html" style="color:var(--brand-gold);">Terms of Service</a> &middot; <a href="cookie-policy.html" style="color:var(--brand-gold);">Cookie Policy</a> &middot; <a href="about.html" style="color:var(--brand-gold);">About</a> &middot; <a href="contact.html" style="color:var(--brand-gold);">Contact</a></p>
 </footer>
 
 </body>

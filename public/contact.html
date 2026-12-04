@@ -8,19 +8,19 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   :root {
-    --green-dark: #0d2b1e;
-    --green-mid: #133828;
-    --green-light: #1a4d34;
-    --gold: #c9a84c;
-    --gold-light: #e2c47a;
+    --navy-dark: var(--brand-navy);
+    --navy-mid: var(--brand-navy-raised);
+    --navy-light: var(--brand-slate);
+    --gold: var(--brand-gold);
+    --gold-light: var(--brand-gold-light);
     --text: #e8e8e8;
-    --text-muted: #a0b0a8;
+    --text-muted: var(--brand-muted);
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
   body {
-    background-color: var(--green-dark);
+    background-color: var(--navy-dark);
     color: var(--text);
     font-family: 'DM Sans', sans-serif;
     font-weight: 300;
@@ -28,7 +28,7 @@
   }
 
   header {
-    background: var(--green-mid);
+    background: var(--navy-mid);
     border-bottom: 1px solid var(--gold);
     padding: 1.2rem 2rem;
     display: flex;
@@ -61,7 +61,7 @@
     letter-spacing: 0.05em;
     margin-bottom: 2rem;
     padding-bottom: 1.5rem;
-    border-bottom: 1px solid var(--green-light);
+    border-bottom: 1px solid var(--navy-light);
   }
 
   p {
@@ -74,8 +74,8 @@
   a:hover { color: var(--gold-light); text-decoration: underline; }
 
   .contact-card {
-    background: var(--green-mid);
-    border: 1px solid var(--green-light);
+    background: var(--navy-mid);
+    border: 1px solid var(--navy-light);
     border-top: 2px solid var(--gold);
     border-radius: 4px;
     padding: 2rem;
@@ -87,7 +87,7 @@
     align-items: flex-start;
     gap: 1rem;
     padding: 1rem 0;
-    border-bottom: 1px solid var(--green-light);
+    border-bottom: 1px solid var(--navy-light);
   }
 
   .contact-item:last-child { border-bottom: none; padding-bottom: 0; }
@@ -155,9 +155,10 @@
     padding: 2rem;
     color: var(--text-muted);
     font-size: 0.8rem;
-    border-top: 1px solid var(--green-light);
+    border-top: 1px solid var(--navy-light);
   }
 </style>
+  <link rel="stylesheet" href="/theme.css">
 </head>
 <body>
 

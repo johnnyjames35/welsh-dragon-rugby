@@ -5,12 +5,12 @@
 
 // ── TEAM COLOURS & CRESTS ────────────────────────────────────
 const TEAM_CONFIG = {
-  wales:    { colour: '#b5132b', bg: '#1a0508', label: '🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales' },
-  scarlets: { colour: '#c8102e', bg: '#1a0508', label: '❤️ Scarlets' },
-  ospreys:  { colour: '#000000', bg: '#111111', label: '⚫ Ospreys' },
-  cardiff:  { colour: '#003087', bg: '#050a1a', label: '🔵 Cardiff Rugby' },
-  dragons:  { colour: '#cc0000', bg: '#1a0505', label: '🐉 Dragons' },
-  world:    { colour: '#c9a84c', bg: '#0d2b1e', label: '🌍 World Rugby' }
+  wales:    { colour: '#ff9aad', bg: 'var(--brand-navy)', label: '🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales' },
+  scarlets: { colour: '#ff9aad', bg: 'var(--brand-navy)', label: '❤️ Scarlets' },
+  ospreys:  { colour: 'var(--brand-ivory)', bg: 'var(--brand-navy)', label: '⚫ Ospreys' },
+  cardiff:  { colour: '#9dcaff', bg: 'var(--brand-navy)', label: '🔵 Cardiff Rugby' },
+  dragons:  { colour: '#ffab99', bg: 'var(--brand-navy)', label: '🐉 Dragons' },
+  world:    { colour: 'var(--brand-gold)', bg: 'var(--brand-navy)', label: '🌍 World Rugby' }
 };
 
 // ── STARS OF THE WEEK ────────────────────────────────────────
@@ -408,10 +408,10 @@ const POSITION_ORDER = {
 };
 
 const POSITION_COLOURS = {
-  'Prop': '#c9a84c', 'Hooker': '#c9a84c', 'Lock': '#c9a84c',
-  'Flanker': '#c9a84c', 'Number 8': '#c9a84c',
-  'Scrum-half': '#b5132b', 'Fly-half': '#b5132b', 'Centre': '#b5132b',
-  'Wing': '#b5132b', 'Full-back': '#b5132b'
+  'Prop': 'var(--brand-gold)', 'Hooker': 'var(--brand-gold)', 'Lock': 'var(--brand-gold)',
+  'Flanker': 'var(--brand-gold)', 'Number 8': 'var(--brand-gold)',
+  'Scrum-half': 'var(--brand-accent-soft)', 'Fly-half': 'var(--brand-accent-soft)', 'Centre': 'var(--brand-accent-soft)',
+  'Wing': 'var(--brand-accent-soft)', 'Full-back': 'var(--brand-accent-soft)'
 };
 
 function normalisePosition(pos) {
@@ -494,7 +494,7 @@ async function loadWalesSquad() {
 }
 
 function renderSquadCard(player, group) {
-  const posColour = POSITION_COLOURS[player.position] || '#c9a84c';
+  const posColour = POSITION_COLOURS[player.position] || 'var(--brand-gold)';
   const initials = getInitials(player.name);
   return `
     <div class="squad-card" data-group="${group}">

@@ -8,56 +8,57 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   :root {
-    --green-dark: #0d2b1e; --green-mid: #133828; --green-light: #1a4d34;
-    --gold: #c9a84c; --gold-light: #e2c47a;
-    --text: #e8e8e8; --text-muted: #a0b0a8;
+    --navy-dark: var(--brand-navy); --navy-mid: var(--brand-navy-raised); --navy-light: var(--brand-slate);
+    --gold: var(--brand-gold); --gold-light: var(--brand-gold-light);
+    --text: #e8e8e8; --text-muted: var(--brand-muted);
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { background-color: var(--green-dark); color: var(--text); font-family: 'DM Sans', sans-serif; font-weight: 300; line-height: 1.8; }
+  body { background-color: var(--navy-dark); color: var(--text); font-family: 'DM Sans', sans-serif; font-weight: 300; line-height: 1.8; }
 
-  header { background: var(--green-mid); border-bottom: 2px solid var(--gold); padding: 16px 20px; display: flex; align-items: center; gap: 14px; }
-  .logo-shield { width: 46px; height: 46px; border-radius: 8px; background: linear-gradient(135deg, #c9a84c, #e2c47a); display: flex; align-items: center; justify-content: center; font-family: 'Cinzel', serif; font-size: 11px; font-weight: 900; color: #0d2b1e; letter-spacing: 1px; flex-shrink: 0; box-shadow: 0 2px 8px rgba(0,0,0,0.4); text-decoration: none; }
+  header { background: var(--navy-mid); border-bottom: 2px solid var(--gold); padding: 16px 20px; display: flex; align-items: center; gap: 14px; }
+  .logo-shield { width: 46px; height: 46px; border-radius: 8px; background: linear-gradient(135deg, var(--brand-gold), var(--brand-gold-light)); display: flex; align-items: center; justify-content: center; font-family: 'Cinzel', serif; font-size: 11px; font-weight: 900; color: var(--brand-navy); letter-spacing: 1px; flex-shrink: 0; box-shadow: 0 2px 8px rgba(0,0,0,0.4); text-decoration: none; }
   .logo-text .site-name { font-family: 'Cinzel', serif; font-size: 20px; font-weight: 900; color: var(--gold); letter-spacing: 1px; }
-  .logo-text p { font-size: 11px; color: #2a7a50; margin-top: 3px; }
+  .logo-text p { font-size: 11px; color: var(--brand-slate); margin-top: 3px; }
 
-  nav { background: var(--green-mid); display: flex; overflow-x: auto; border-top: 1px solid rgba(201,168,76,0.2); }
+  nav { background: var(--navy-mid); display: flex; overflow-x: auto; border-top: 1px solid rgba(212,180,119,0.2); }
   nav a { color: var(--text); background: none; border: none; border-bottom: 3px solid transparent; padding: 12px 20px; font-size: 13px; font-family: 'DM Sans', sans-serif; font-weight: 600; white-space: nowrap; opacity: 0.6; transition: all 0.2s; text-decoration: none; display: block; }
   nav a:hover { opacity: 1; color: var(--gold-light); }
   nav a.active { opacity: 1; border-bottom-color: var(--gold); color: var(--gold-light); }
 
-  .hero { background: linear-gradient(135deg, var(--green-mid), var(--green-dark)); border-bottom: 2px solid rgba(201,168,76,0.2); padding: 50px 20px; text-align: center; }
-  .hero-badge { display: inline-block; background: var(--gold); color: var(--green-dark); font-family: 'Cinzel', serif; font-size: 10px; font-weight: 900; letter-spacing: 0.15em; padding: 4px 14px; border-radius: 2px; margin-bottom: 16px; text-transform: uppercase; }
+  .hero { background: linear-gradient(135deg, var(--navy-mid), var(--navy-dark)); border-bottom: 2px solid rgba(212,180,119,0.2); padding: 50px 20px; text-align: center; }
+  .hero-badge { display: inline-block; background: var(--gold); color: var(--navy-dark); font-family: 'Cinzel', serif; font-size: 10px; font-weight: 900; letter-spacing: 0.15em; padding: 4px 14px; border-radius: 2px; margin-bottom: 16px; text-transform: uppercase; }
   .hero h1 { font-family: 'Cinzel', serif; font-size: clamp(28px, 5vw, 44px); font-weight: 900; color: var(--gold); margin-bottom: 12px; }
   .hero p { font-size: 15px; color: var(--text); max-width: 600px; margin: 0 auto; line-height: 1.7; opacity: 0.85; }
 
   main { max-width: 860px; margin: 0 auto; padding: 40px 20px 60px; }
 
-  .founder-card { background: var(--green-mid); border: 1px solid rgba(201,168,76,0.25); border-left: 4px solid var(--gold); border-radius: 8px; padding: 28px 32px; margin-bottom: 40px; }
+  .founder-card { background: var(--navy-mid); border: 1px solid rgba(212,180,119,0.25); border-left: 4px solid var(--gold); border-radius: 8px; padding: 28px 32px; margin-bottom: 40px; }
   .founder-card h2 { font-family: 'Cinzel', serif; font-size: 18px; color: var(--gold); margin-bottom: 16px; }
   .founder-card p { color: var(--text-muted); font-size: 15px; margin-bottom: 14px; line-height: 1.8; }
   .founder-card p:last-child { margin-bottom: 0; }
   .founder-card strong { color: var(--text); }
 
   .section { margin-bottom: 36px; }
-  .section h2 { font-family: 'Cinzel', serif; font-size: 16px; color: var(--gold-light); letter-spacing: 0.04em; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid rgba(201,168,76,0.15); }
+  .section h2 { font-family: 'Cinzel', serif; font-size: 16px; color: var(--gold-light); letter-spacing: 0.04em; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid rgba(212,180,119,0.15); }
   .section p { color: var(--text-muted); font-size: 15px; margin-bottom: 12px; line-height: 1.8; }
   .section ul { color: var(--text-muted); margin: 0.5rem 0 1rem 1.5rem; font-size: 15px; }
   .section ul li { margin-bottom: 6px; }
 
   .teams-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 16px 0; }
-  .team-card { background: var(--green-mid); border: 1px solid var(--green-light); border-top: 2px solid var(--gold); padding: 16px 12px; border-radius: 6px; text-align: center; }
+  .team-card { background: var(--navy-mid); border: 1px solid var(--navy-light); border-top: 2px solid var(--gold); padding: 16px 12px; border-radius: 6px; text-align: center; }
   .team-card .team-name { font-family: 'Cinzel', serif; font-size: 13px; color: var(--gold-light); }
 
-  .passion-quote { background: linear-gradient(135deg, var(--green-mid), var(--green-dark)); border: 1px solid rgba(201,168,76,0.2); border-left: 4px solid var(--gold); border-radius: 0 8px 8px 0; padding: 20px 28px; margin: 28px 0; font-family: 'Cinzel', serif; font-size: 14px; color: var(--gold-light); line-height: 1.9; }
+  .passion-quote { background: linear-gradient(135deg, var(--navy-mid), var(--navy-dark)); border: 1px solid rgba(212,180,119,0.2); border-left: 4px solid var(--gold); border-radius: 0 8px 8px 0; padding: 20px 28px; margin: 28px 0; font-family: 'Cinzel', serif; font-size: 14px; color: var(--gold-light); line-height: 1.9; }
 
   a { color: var(--gold); text-decoration: none; }
   a:hover { color: var(--gold-light); text-decoration: underline; }
 
-  footer { background: var(--green-mid); border-top: 2px solid var(--gold); padding: 32px 20px; text-align: center; margin-top: 20px; }
+  footer { background: var(--navy-mid); border-top: 2px solid var(--gold); padding: 32px 20px; text-align: center; margin-top: 20px; }
   .footer-logo { font-family: 'Cinzel', serif; font-size: 20px; font-weight: 900; color: var(--gold); margin-bottom: 8px; }
-  footer p { font-size: 13px; color: #2a7a50; }
+  footer p { font-size: 13px; color: var(--brand-slate); }
   footer a { color: var(--gold); text-decoration: none; }
 </style>
+  <link rel="stylesheet" href="/theme.css">
 </head>
 <body>
 

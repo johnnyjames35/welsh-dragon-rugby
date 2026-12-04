@@ -1,0 +1,18 @@
+:root {
+  --brand-navy: #10283f;
+  --brand-gold: #d4b477;
+  --brand-ivory: #f7f5ef;
+  --brand-slate: #344d62;
+  --brand-navy-shadow: #0a1b2c;
+  --brand-navy-raised: #1c354a;
+  --brand-gold-light: #ecd09a;
+  --brand-text-soft: #e2e8ed;
+  --brand-muted: #bdcdd9;
+  --brand-accent-soft: #a9c3d8;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-ivory);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px var(--brand-navy);
+}
