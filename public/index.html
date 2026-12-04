@@ -249,7 +249,6 @@
 
     /* FOOTER */
     footer { background: var(--navy-deep); border-top: 1px solid var(--border); color: var(--text-muted); text-align: center; padding: 24px 16px; font-size: 12px; margin-top: 40px; }
-    footer a { color: var(--navy-accent); }
     .footer-dragon { font-size: 28px; display: block; margin-bottom: 10px; opacity: 0.5; }
     ::-webkit-scrollbar { width: 6px; height: 6px; }
     ::-webkit-scrollbar-track { background: var(--navy-deep); }
@@ -908,9 +907,9 @@
     item.a.forEach((ans,i)=>{
       const btn=document.createElement('button');
       btn.textContent=ans;
-      btn.style.cssText='text-align:left;background:rgba(10,35,24,0.72);color:#f8f5ee;border:1px solid rgba(42,122,80,0.8);font-weight:800;padding:15px;border-radius:12px;cursor:pointer;width:100%;font-size:1rem;';
+      btn.style.cssText='text-align:left;background:var(--brand-navy);color:var(--brand-ivory);border:1px solid var(--brand-accent-soft);font-weight:800;padding:15px;border-radius:12px;cursor:pointer;width:100%;font-size:1rem;';
       btn.onmouseover=()=>btn.style.borderColor='var(--brand-gold)';
-      btn.onmouseout=()=>btn.style.borderColor='rgba(103,133,158,0.8)';
+      btn.onmouseout=()=>btn.style.borderColor='var(--brand-accent-soft)';
       btn.onclick=()=>wrsChoose(i,btn);
       answers.appendChild(btn);
     });
@@ -982,9 +981,9 @@
 
 <footer style="background:var(--brand-navy);border-top:1px solid rgba(212,180,119,0.2);color:var(--brand-muted);text-align:center;padding:24px 16px;font-size:12px;margin-top:40px;">
   <img src="wales-flag.png.png" alt="Welsh Dragon" style="width:48px;height:30px;object-fit:cover;border-radius:4px;opacity:0.5;display:block;margin:0 auto 10px;" />
-  <p>Welsh Dragon Rugby &copy; 2026 &nbsp;|&nbsp; Data: API-Sports &nbsp;|&nbsp; <a href="/cdn-cgi/l/email-protection#d6beb3babab996a1b3baa5beb2a4b7b1b9b8a4a3b1b4aff8b5b9f8a3bd" style="color:var(--brand-gold);"><span class="__cf_email__" data-cfemail="d9b1bcb5b5b699aebcb5aab1bdabb8beb6b7abacbebba0f7bab6f7acb2">[email&#160;protected]</span></a></p>
+  <p>Welsh Dragon Rugby &copy; 2026 &nbsp;|&nbsp; Data: API-Sports &nbsp;|&nbsp; <a href="/cdn-cgi/l/email-protection#d6beb3babab996a1b3baa5beb2a4b7b1b9b8a4a3b1b4aff8b5b9f8a3bd"><span class="__cf_email__" data-cfemail="d9b1bcb5b5b699aebcb5aab1bdabb8beb6b7abacbebba0f7bab6f7acb2">[email&#160;protected]</span></a></p>
   <p style="margin-top:5px;">Independent fan site — not affiliated with the Welsh Rugby Union, the Welsh regions or World Rugby.</p>
-<p style="margin-top:5px;"><a href="privacy-policy.html" style="color:var(--brand-gold);">Privacy Policy</a> &middot; <a href="terms.html" style="color:var(--brand-gold);">Terms of Service</a> &middot; <a href="cookie-policy.html" style="color:var(--brand-gold);">Cookie Policy</a></p>
+<p style="margin-top:5px;"><a href="privacy-policy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="cookie-policy.html">Cookie Policy</a></p>
   <p style="margin-top:5px;">Celebrating Welsh rugby — Wales · Scarlets · Ospreys · Cardiff Rugby · Dragons</p>
 </footer>
 

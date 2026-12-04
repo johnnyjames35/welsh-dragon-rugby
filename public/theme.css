@@ -38,3 +38,17 @@ nav a[aria-current="page"] {
 nav a:focus-visible {
   outline-offset: -3px;
 }
+
+footer a,
+.page-footer a {
+  color: var(--brand-gold);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+footer a:hover,
+footer a:focus-visible,
+.page-footer a:hover,
+.page-footer a:focus-visible {
+  color: var(--brand-gold-light);
+}
