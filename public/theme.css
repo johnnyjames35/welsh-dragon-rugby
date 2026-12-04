@@ -9,6 +9,7 @@
   --brand-text-soft: #e2e8ed;
   --brand-muted: #bdcdd9;
   --brand-accent-soft: #a9c3d8;
+  --brand-form-border: #67859e;
 }
 
 :focus-visible {
@@ -51,4 +52,42 @@ footer a:focus-visible,
 .page-footer a:hover,
 .page-footer a:focus-visible {
   color: var(--brand-gold-light);
+}
+
+:where(a[href]) {
+  color: var(--brand-gold);
+}
+
+:where(a[href]:hover, a[href]:focus-visible) {
+  color: var(--brand-gold-light);
+}
+
+:where(input, textarea)::placeholder {
+  color: var(--brand-muted);
+  opacity: 1;
+}
+
+:is(.wdr-strip, .wdr-signup) form {
+  accent-color: var(--brand-gold);
+  color-scheme: dark;
+}
+
+:is(.wdr-strip, .wdr-signup) form input[type="email"] {
+  background: var(--brand-navy);
+  border-color: var(--brand-form-border);
+  color: var(--brand-ivory);
+}
+
+:is(.wdr-strip, .wdr-signup) form button[type="submit"]:enabled:is(:hover, :focus-visible) {
+  background: var(--brand-gold-light);
+}
+
+:is(.wdr-strip, .wdr-signup) form button[type="submit"]:enabled:active {
+  background: var(--brand-gold);
+}
+
+:is(.wdr-strip, .wdr-signup) form button[type="submit"]:disabled {
+  background: var(--brand-slate);
+  color: var(--brand-ivory);
+  opacity: 1;
 }
