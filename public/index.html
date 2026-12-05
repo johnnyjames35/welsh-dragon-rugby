@@ -41,7 +41,7 @@
     header::before { display: none; }
     .header-top { display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; position: relative; }
     .logo { display: flex; align-items: center; gap: 16px; }
-    .logo-shield { width: 46px; height: 46px; border-radius: 8px; background: linear-gradient(135deg, var(--gold), var(--gold-light)); display: flex; align-items: center; justify-content: center; font-family: 'Cinzel', serif; font-size: 11px; font-weight: 900; color: var(--navy-deep); letter-spacing: 1px; flex-shrink: 0; box-shadow: 0 2px 8px rgba(0,0,0,0.4); }
+    .header-dragon { width: clamp(44px, 9vw, 72px); height: auto; flex: none; }
     .logo-text h1 { font-family: 'Cinzel', serif; font-size: 22px; font-weight: 900; letter-spacing: 1px; color: var(--gold-light); line-height: 1.1; }
     .logo-text p { font-size: 11px; color: var(--navy-accent); margin-top: 3px; letter-spacing: 0.5px; }
     .header-tagline { font-family: 'Cinzel', serif; font-size: 13px; color: var(--gold); letter-spacing: 1px; }
@@ -103,6 +103,8 @@
       white-space: nowrap;
       gap: 6px;
     }
+    .ticker-dragon { width: 24px; height: auto; flex: none; }
+    .ticker-item .ticker-dragon { margin-inline-end: 6px; }
     .ticker-label::after {
       content: '';
       position: absolute;
@@ -356,7 +358,7 @@
 <header>
   <div class="header-top">
     <div class="logo">
-      <div class="logo-shield">WDR</div>
+      <img class="header-dragon" src="/heraldic-welsh-red-dragon.webp" width="192" height="114" alt="">
       <div class="logo-text">
         <h1>Welsh Dragon Rugby</h1>
         <p>Live scores · Fixtures · Tables</p>
@@ -390,21 +392,21 @@
        ROLLING TICKER BANNER
   ═══════════════════════════════════════ -->
   <div class="ticker-wrap" aria-label="Latest news ticker">
-    <div class="ticker-label">🐉 LIVE</div>
+    <div class="ticker-label"><img class="ticker-dragon" src="/heraldic-welsh-red-dragon.webp" width="192" height="114" alt="">LIVE</div>
     <div class="ticker-track" id="ticker-track">
       <!-- Items duplicated for seamless infinite loop -->
       <span class="ticker-item">🏉 Nations Championship: Wales beat Japan 40–10 to finish ninth</span>
-      <span class="ticker-item ticker-link" onclick="window.location.href='wales-women.html'">🐉 Wales Women: Japan tour results · 2027 Six Nations dates</span>
+      <span class="ticker-item ticker-link" onclick="window.location.href='wales-women.html'"><img class="ticker-dragon" src="/heraldic-welsh-red-dragon.webp" width="192" height="114" alt="">Wales Women: Japan tour results · 2027 Six Nations dates</span>
       <span class="ticker-item ticker-link" onclick="document.getElementById('wrsStartPanel').scrollIntoView({behavior:'smooth'})">🔥 Take the Ultimate Welsh Rugby Fan Quiz</span>
-      <span class="ticker-item">🐉 Cymru am Byth</span>
+      <span class="ticker-item"><img class="ticker-dragon" src="/heraldic-welsh-red-dragon.webp" width="192" height="114" alt="">Cymru am Byth</span>
       <span class="ticker-item">📊 URC fixtures & live scores</span>
       <span class="ticker-item ticker-link" onclick="document.getElementById('matchday-signup').scrollIntoView({behavior:'smooth'})">📩 Get Wales match-day emails</span>
       <span class="ticker-item ticker-link" onclick="document.getElementById('matchday-signup').scrollIntoView({behavior:'smooth'})">📧 Free Wales match-day emails: join the list</span>
       <!-- Duplicate set for seamless loop -->
       <span class="ticker-item">🏉 Nations Championship: Wales beat Japan 40–10 to finish ninth</span>
-      <span class="ticker-item ticker-link" onclick="window.location.href='wales-women.html'">🐉 Wales Women: Japan tour results · 2027 Six Nations dates</span>
+      <span class="ticker-item ticker-link" onclick="window.location.href='wales-women.html'"><img class="ticker-dragon" src="/heraldic-welsh-red-dragon.webp" width="192" height="114" alt="">Wales Women: Japan tour results · 2027 Six Nations dates</span>
       <span class="ticker-item ticker-link" onclick="document.getElementById('wrsStartPanel').scrollIntoView({behavior:'smooth'})">🔥 Take the Ultimate Welsh Rugby Fan Quiz</span>
-      <span class="ticker-item">🐉 Cymru am Byth</span>
+      <span class="ticker-item"><img class="ticker-dragon" src="/heraldic-welsh-red-dragon.webp" width="192" height="114" alt="">Cymru am Byth</span>
       <span class="ticker-item">📊 URC fixtures & live scores</span>
       <span class="ticker-item ticker-link" onclick="document.getElementById('matchday-signup').scrollIntoView({behavior:'smooth'})">📩 Get Wales match-day emails</span>
       <span class="ticker-item ticker-link" onclick="document.getElementById('matchday-signup').scrollIntoView({behavior:'smooth'})">📧 Free Wales match-day emails: join the list</span>
