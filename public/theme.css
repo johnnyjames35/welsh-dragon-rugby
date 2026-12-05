@@ -91,3 +91,26 @@ footer a:focus-visible,
   color: var(--brand-ivory);
   opacity: 1;
 }
+
+/* Readable small text: article dates, header strapline, footer line */
+.article-meta span:not(.author):not(.dot),
+.logo-text p,
+footer p {
+  color: var(--brand-muted);
+}
+
+/* Readable fixture boxes on the home page */
+.nations-fixture.played {
+  opacity: 1;
+}
+
+.nations-fixture-date,
+.nations-fixture-venue,
+.nations-fixture-time {
+  font-size: 11.5px;
+}
+
+.nations-fixture-date,
+.nations-fixture-venue {
+  color: var(--brand-text-soft);
+}
