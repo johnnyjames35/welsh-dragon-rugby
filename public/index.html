@@ -165,6 +165,23 @@
     /* ── KEY FIX: single centring class used everywhere ── */
     .page-width { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
 
+    .latest-stories { margin-bottom: 24px; }
+    .latest-stories-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 16px; margin-bottom: 8px; }
+    .latest-stories-header h2 { font-family: 'Cinzel', serif; font-size: clamp(19px, 2.5vw, 24px); color: var(--brand-gold-light); }
+    .match-centre-links { display: flex; flex-wrap: wrap; gap: 16px; }
+    .match-centre-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; font-weight: 600; }
+    .latest-stories-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+    .latest-stories-list li { display: flex; }
+    .latest-story { display: flex; flex: 1; flex-direction: column; gap: 6px; padding: 14px; background: var(--navy-mid); border: 1px solid var(--border); border-radius: 8px; text-decoration: none; }
+    .latest-story:hover { border-color: var(--brand-gold); text-decoration: underline; }
+    .latest-story-category { font-size: 11px; color: var(--brand-gold-light); }
+    .latest-story-title { font-size: 14px; font-weight: 700; line-height: 1.35; color: var(--off-white); }
+    #homepage-fixtures, #homepage-standings { scroll-margin-top: 16px; }
+
+    @media (max-width: 768px) {
+      .latest-stories-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
     /* MAIN CONTAINER */
     .container { max-width: 1120px; margin: 0 auto; padding: 24px 16px; }
     .grid { display: grid; grid-template-columns: 1fr 320px; gap: 22px; }
@@ -522,6 +539,42 @@
 
   <!-- HOME -->
   <div id="home" class="section active">
+    <section class="latest-stories" aria-labelledby="latest-stories-heading">
+      <div class="latest-stories-header">
+        <h2 id="latest-stories-heading">Latest Stories</h2>
+        <div class="match-centre-links">
+          <a href="#homepage-fixtures">Fixtures</a>
+          <a href="#homepage-standings">Tables</a>
+        </div>
+      </div>
+      <ul class="latest-stories-list">
+        <li>
+          <a class="latest-story" href="cardiff-v-ulster-scarlets-v-connacht-preview-5-december-2026.html">
+            <span class="latest-story-category">Regional rugby</span>
+            <span class="latest-story-title">Cardiff v Ulster and Scarlets v Connacht: team news and kick-off times</span>
+          </a>
+        </li>
+        <li>
+          <a class="latest-story" href="wales-women-2026-turnaround.html">
+            <span class="latest-story-category">Wales Women</span>
+            <span class="latest-story-title">How Wales Women turned 2026 around</span>
+          </a>
+        </li>
+        <li>
+          <a class="latest-story" href="wales-women-players.html">
+            <span class="latest-story-category">Player profiles</span>
+            <span class="latest-story-title">Meet nine Wales Women players</span>
+          </a>
+        </li>
+        <li>
+          <a class="latest-story" href="dragons-abroad-5-december-2026.html">
+            <span class="latest-story-category">Dragons Abroad</span>
+            <span class="latest-story-title">Rees-Zammit’s derby double and Callender’s first Quins captaincy</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
     <div class="grid">
       <div>
         <section aria-labelledby="home-wales-women" style="background:linear-gradient(135deg,var(--navy-mid),var(--navy-deep));border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:16px 20px;margin-bottom:18px;">
@@ -595,7 +648,7 @@
           </div>
         </div>
 
-        <div class="next-match">
+        <div class="next-match" id="homepage-fixtures" tabindex="-1">
           <div class="label">Next Wales Match</div>
           <div id="next-teams" class="teams">Loading...</div>
           <div id="next-detail" class="detail"></div>
@@ -623,7 +676,7 @@
       </div>
 
       <!-- SIDEBAR -->
-      <div>
+      <div id="homepage-standings" tabindex="-1">
         <div class="card">
           <div class="card-header"><span class="icon">📊</span> URC standings</div>
           <div class="switcher">
