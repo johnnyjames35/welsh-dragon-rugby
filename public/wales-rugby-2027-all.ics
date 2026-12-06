@@ -1,0 +1,139 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Welsh Dragon Rugby//Wales Rugby 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wales Rugby 2027 (men, women, U20)
+X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:wales-2027-men-r1@welshdragonrugby.co.uk
+DTSTAMP:20261206T120000Z
+DTSTART:20270206T164000Z
+DTEND:20270206T184000Z
+SUMMARY:France v Wales (Men's Six Nations 2027)
+LOCATION:Stade de France, Paris
+DESCRIPTION:Men's Six Nations 2027 Round 1. Kick-off times are UK time and the end time is an estimate. Details: https://welshdragonrugby.co.uk/six-nations-2027-wales-fixtures.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wales-2027-men-r2@welshdragonrugby.co.uk
+DTSTAMP:20261206T120000Z
+DTSTART:20270213T164000Z
+DTEND:20270213T184000Z
+SUMMARY:Scotland v Wales (Men's Six Nations 2027)
+LOCATION:Murrayfield, Edinburgh
+DESCRIPTION:Men's Six Nations 2027 Round 2. Kick-off times are UK time and the end time is an estimate. Details: https://welshdragonrugby.co.uk/six-nations-2027-wales-fixtures.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wales-2027-men-r3@welshdragonrugby.co.uk
+DTSTAMP:20261206T120000Z
+DTSTART:20270220T141000Z
+DTEND:20270220T161000Z
+SUMMARY:Wales v Ireland (Men's Six Nations 2027)
+LOCATION:Principality Stadium, Cardiff
+DESCRIPTION:Men's Six Nations 2027 Round 3. Kick-off times are UK time and the end time is an estimate. Details: https://welshdragonrugby.co.uk/six-nations-2027-wales-fixtures.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wales-2027-men-r4@welshdragonrugby.co.uk
+DTSTAMP:20261206T120000Z
+DTSTART:20270306T164000Z
+DTEND:20270306T184000Z
+SUMMARY:Wales v England (Men's Six Nations 2027)
+LOCATION:Principality Stadium, Cardiff
+DESCRIPTION:Men's Six Nations 2027 Round 4. Kick-off times are UK time and the end time is an estimate. Details: https://welshdragonrugby.co.uk/six-nations-2027-wales-fixtures.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wales-2027-men-r5@welshdragonrugby.co.uk
+DTSTAMP:20261206T120000Z
+DTSTART:20270313T141000Z
+DTEND:20270313T161000Z
+SUMMARY:Italy v Wales (Men's Six Nations 2027)
+LOCATION:Stadio Olimpico, Rome
+DESCRIPTION:Men's Six Nations 2027 Round 5. Kick-off times are UK time and the end time is an estimate. Details: https://welshdragonrugby.co.uk/six-nations-2027-wales-fixtures.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wales-2027-women-r1@welshdragonrugby.co.uk
+DTSTAMP:20261206T120000Z
+DTSTART:20270410T134500Z
+DTEND:20270410T154500Z
+SUMMARY:Wales v England (Women's Six Nations 2027)
+DESCRIPTION:Women's Six Nations 2027 Round 1. Kick-off times are UK time and the end time is an estimate. Details: https://welshdragonrugby.co.uk/wales-women-six-nations-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wales-2027-women-r2@welshdragonrugby.co.uk
+DTSTAMP:20261206T120000Z
+DTSTART:20270417T111500Z
+DTEND:20270417T131500Z
+SUMMARY:Italy v Wales (Women's Six Nations 2027)
+DESCRIPTION:Women's Six Nations 2027 Round 2. Kick-off times are UK time and the end time is an estimate. Details: https://welshdragonrugby.co.uk/wales-women-six-nations-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wales-2027-women-r3@welshdragonrugby.co.uk
+DTSTAMP:20261206T120000Z
+DTSTART:20270424T113000Z
+DTEND:20270424T133000Z
+SUMMARY:Wales v Ireland (Women's Six Nations 2027)
+DESCRIPTION:Women's Six Nations 2027 Round 3. Kick-off times are UK time and the end time is an estimate. Details: https://welshdragonrugby.co.uk/wales-women-six-nations-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wales-2027-women-r4@welshdragonrugby.co.uk
+DTSTAMP:20261206T120000Z
+DTSTART:20270508T113000Z
+DTEND:20270508T133000Z
+SUMMARY:France v Wales (Women's Six Nations 2027)
+DESCRIPTION:Women's Six Nations 2027 Round 4. Kick-off times are UK time and the end time is an estimate. Details: https://welshdragonrugby.co.uk/wales-women-six-nations-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wales-2027-women-r5@welshdragonrugby.co.uk
+DTSTAMP:20261206T120000Z
+DTSTART:20270515T133000Z
+DTEND:20270515T153000Z
+SUMMARY:Scotland v Wales (Women's Six Nations 2027)
+LOCATION:Hive Stadium, Edinburgh
+DESCRIPTION:Women's Six Nations 2027 Round 5. Kick-off times are UK time and the end time is an estimate. Details: https://welshdragonrugby.co.uk/wales-women-six-nations-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wales-2027-u20-r1@welshdragonrugby.co.uk
+DTSTAMP:20261206T120000Z
+DTSTART:20270205T181000Z
+DTEND:20270205T201000Z
+SUMMARY:France U20 v Wales U20 (U20 Six Nations 2027)
+LOCATION:Stade Maurice David, Aix-en-Provence
+DESCRIPTION:U20 Six Nations 2027 Round 1. Kick-off times are UK time and the end time is an estimate. Details: https://welshdragonrugby.co.uk/wales-u20-six-nations-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wales-2027-u20-r2@welshdragonrugby.co.uk
+DTSTAMP:20261206T120000Z
+DTSTART:20270212T191500Z
+DTEND:20270212T211500Z
+SUMMARY:Scotland U20 v Wales U20 (U20 Six Nations 2027)
+LOCATION:Hive Stadium, Edinburgh
+DESCRIPTION:U20 Six Nations 2027 Round 2. Kick-off times are UK time and the end time is an estimate. Details: https://welshdragonrugby.co.uk/wales-u20-six-nations-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wales-2027-u20-r3@welshdragonrugby.co.uk
+DTSTAMP:20261206T120000Z
+DTSTART:20270219T194500Z
+DTEND:20270219T214500Z
+SUMMARY:Wales U20 v Ireland U20 (U20 Six Nations 2027)
+LOCATION:Cardiff Arms Park
+DESCRIPTION:U20 Six Nations 2027 Round 3. Kick-off times are UK time and the end time is an estimate. Details: https://welshdragonrugby.co.uk/wales-u20-six-nations-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wales-2027-u20-r4@welshdragonrugby.co.uk
+DTSTAMP:20261206T120000Z
+DTSTART:20270305T194500Z
+DTEND:20270305T214500Z
+SUMMARY:Wales U20 v England U20 (U20 Six Nations 2027)
+LOCATION:Cardiff Arms Park
+DESCRIPTION:U20 Six Nations 2027 Round 4. Kick-off times are UK time and the end time is an estimate. Details: https://welshdragonrugby.co.uk/wales-u20-six-nations-2027.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wales-2027-u20-r5@welshdragonrugby.co.uk
+DTSTAMP:20261206T120000Z
+DTSTART:20270312T191500Z
+DTEND:20270312T211500Z
+SUMMARY:Italy U20 v Wales U20 (U20 Six Nations 2027)
+LOCATION:Stadio Monigo, Treviso
+DESCRIPTION:U20 Six Nations 2027 Round 5. Kick-off times are UK time and the end time is an estimate. Details: https://welshdragonrugby.co.uk/wales-u20-six-nations-2027.html
+END:VEVENT
+END:VCALENDAR
