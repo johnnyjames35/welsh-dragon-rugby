@@ -350,6 +350,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://welshdragonrugby.co.uk/wales-v-france-head-to-head.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://welshdragonrugby.co.uk/wales-v-scotland-head-to-head.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://welshdragonrugby.co.uk/wales-rugby-fixtures-2027.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
