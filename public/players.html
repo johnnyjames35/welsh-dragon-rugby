@@ -107,11 +107,11 @@
     .hero h1 { font-family: 'Cinzel', serif; font-size: clamp(24px, 4vw, 36px); font-weight: 900; color: var(--gold); margin-bottom: 10px; }
     .hero p { font-size: 14px; color: var(--text-muted); max-width: 500px; margin: 0 auto; }
     .container { max-width: 900px; margin: 0 auto; padding: 32px 20px; }
-    .section-title { font-family: 'Cinzel', serif; font-size: 13px; color: var(--gold); letter-spacing: 2px; text-transform: uppercase; margin: 40px 0 20px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+    .section-title { font-weight: 400; font-family: 'Cinzel', serif; font-size: 13px; color: var(--gold); letter-spacing: 2px; text-transform: uppercase; margin: 40px 0 20px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
     .section-title:first-child { margin-top: 0; }
     .profile { background: var(--card); border: 1px solid var(--border); border-radius: 12px; margin-bottom: 32px; overflow: hidden; }
     .profile-header { background: linear-gradient(135deg, var(--navy-mid), var(--navy-bright)); padding: 24px 28px; }
-    .profile-name { font-family: 'Cinzel', serif; font-size: clamp(20px, 3vw, 26px); font-weight: 900; color: var(--gold-light); margin-bottom: 8px; }
+    .profile-name { display: block; font-family: 'Cinzel', serif; font-size: clamp(20px, 3vw, 26px); font-weight: 900; color: var(--gold-light); margin-bottom: 8px; }
     .profile-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
     .tag { background: rgba(212,180,119,0.15); border: 1px solid var(--border); border-radius: 20px; padding: 3px 12px; color: var(--gold); font-size: 12px; font-weight: 600; }
     .profile-stats { display: flex; gap: 24px; flex-wrap: wrap; }
@@ -121,7 +121,7 @@
     .profile-body { padding: 28px; line-height: 1.85; font-size: 15px; color: var(--off-white); }
     .profile-body p { margin-bottom: 16px; }
     .profile-body p:last-child { margin-bottom: 0; }
-    .profile-body h3 { font-family: 'Cinzel', serif; font-size: 14px; color: var(--gold); margin: 24px 0 10px; }
+    .profile-body h4 { font-family: 'Cinzel', serif; font-size: 14px; color: var(--gold); margin: 24px 0 10px; }
     .profile-body strong { color: var(--white); font-weight: 600; }
     footer { background: var(--navy-mid); border-top: 2px solid var(--gold); padding: 32px 20px; text-align: center; margin-top: 20px; }
     .footer-logo { font-family: 'Cinzel', serif; font-size: 20px; font-weight: 900; color: var(--gold); margin-bottom: 8px; }
@@ -186,15 +186,15 @@
 <div class="hero">
   <div class="hero-badge">Player Profiles</div>
   <h1>Wales Player Profiles: Height, Weight and Position</h1>
-  <p>Heights, weights and in-depth profiles of key Wales players.</p>
+  <p style="max-width:640px;">How tall are the Wales rugby players? Dafydd Jenkins is the tallest in our height table at 2.01m (6ft 7in), Louis Rees-Zammit is 1.91m (6ft 3in) and Jac Morgan is 1.80m (5ft 11in). Blair Murray and Sam Costelow are the shortest at 1.73m (5ft 8in). Full heights, weights and profiles are below.</p>
 </div>
 
 <div class="container">
 
-  <p style="margin:0 0 16px;padding:14px 18px;border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;"><strong>Full profiles:</strong> <a href="jac-morgan-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Jac Morgan</a> &middot; <a href="dafydd-jenkins-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Dafydd Jenkins</a> &middot; <a href="blair-murray-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Blair Murray</a> &middot; <a href="dewi-lake-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Dewi Lake</a> &middot; <a href="sam-costelow-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Sam Costelow</a> &middot; <a href="louis-rees-zammit-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Louis Rees-Zammit</a> &middot; <a href="dan-edwards-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Dan Edwards</a> &middot; <a href="rio-dyer-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Rio Dyer</a> &middot; <a href="ellis-mee-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Ellis Mee</a></p>
-  <p style="margin:0 0 24px;padding:14px 18px;border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;">&#127996; <strong>Wales Women:</strong> see our <a href="wales-women-players.html" style="color:var(--gold-light);">Wales Women player profiles</a> for Sisilia Tuipulotu, Alex Callender, Kate Williams and Jasmine Joyce-Butchers.</p>
+  <p style="margin:0 0 16px;padding:14px 18px;border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;"><strong>Full profiles:</strong> <a href="jac-morgan-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Jac Morgan</a> &middot; <a href="dafydd-jenkins-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Dafydd Jenkins</a> &middot; <a href="blair-murray-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Blair Murray</a> &middot; <a href="dewi-lake-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Dewi Lake</a> &middot; <a href="sam-costelow-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Sam Costelow</a> &middot; <a href="louis-rees-zammit-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Louis Rees-Zammit</a> &middot; <a href="dan-edwards-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Dan Edwards</a> &middot; <a href="rio-dyer-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Rio Dyer</a> &middot; <a href="ellis-mee-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Ellis Mee</a> &middot; <a href="aaron-wainwright-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Aaron Wainwright</a> &middot; <a href="tomos-williams-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Tomos Williams</a> &middot; <a href="tommy-reffell-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Tommy Reffell</a> &middot; <a href="rhys-carre-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Rhys Carre</a> &middot; <a href="christ-tshiunza-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Christ Tshiunza</a> &middot; <a href="carwyn-tuipulotu-profile.html" style="color:var(--gold-light);display:inline-block;padding:6px 0;">Carwyn Tuipulotu</a></p>
+  <p style="margin:0 0 24px;padding:14px 18px;border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;">&#127996; <strong>Wales Women:</strong> see our <a href="wales-women-players.html" style="color:var(--gold-light);">Wales Women player profiles</a> for nine players, including Sisilia Tuipulotu, Alex Callender, Kate Williams, Jasmine Joyce-Butchers and Keira Bevan.</p>
 
-  <div class="section-title">📏 Wales Rugby Player Heights</div>
+  <h2 class="section-title">📏 Wales Rugby Player Heights</h2>
   <div class="heights-wrap">
     <table class="heights-table">
       <thead><tr><th>Player</th><th>Height</th><th>Position</th></tr></thead>
@@ -212,14 +212,14 @@
   </div>
   <p class="heights-note">Heights from official WRU, club, Six Nations and British &amp; Irish Lions player profiles. Updated 13 December 2026.</p>
 
-  <div class="section-title">🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales Squad Profiles</div>
+  <h2 class="section-title">🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales Squad Profiles</h2>
 
   <!-- TOM ROGERS -->
   <div class="profile">
     <div class="profile-header has-photo">
       <img class="profile-photo" src="images/players/rogers.jpg" alt="Tom Rogers playing for the Scarlets" width="320" height="400" loading="lazy">
       <div class="profile-head-text">
-      <div class="profile-name">Tom Rogers</div>
+      <h3 class="profile-name">Tom Rogers</h3>
       <div class="profile-meta">
         <span class="tag">Wing</span>
         <span class="tag">Ospreys</span>
@@ -234,9 +234,9 @@
     </div></div>
     <div class="profile-body">
       <p>Tom Rogers has emerged as one of the most exciting wings in Welsh rugby, combining explosive pace with a clinical finishing ability that has seen him become a genuine match-winner at both regional and international level. Born in West Wales, Rogers came through the Scarlets academy after starting his rugby journey at Cefneithin RFC and Tumble RFC.</p>
-      <h3>Scarlets Career and Move to the Ospreys</h3>
+      <h4>Scarlets Career and Move to the Ospreys</h4>
       <p>Rogers made his senior debut for the Scarlets in November 2017 against Exeter in the Anglo-Welsh Cup. After gaining experience on the World Rugby Sevens Series circuit, he returned to XVs rugby and has gone on to make over 80 appearances for the Scarlets, scoring more than 19 tries. His reliability was underscored by a contract extension signed in February 2024 securing his commitment to the region. He left the Scarlets at the end of the 2025-26 season to join the Ospreys.</p>
-      <h3>Wales International</h3>
+      <h4>Wales International</h4>
       <p>Rogers made his Wales senior debut in July 2021 and has become an increasingly important figure in the national setup. His 2025 Six Nations campaign saw him start against France and Italy and score his first international try against Ireland. The highlight of his international career to date came in November 2025 when he became the <strong>first player from the northern hemisphere — and only the fourth in international history — to score a hat-trick against New Zealand</strong>, a stunning individual achievement that announced him on the world stage.</p>
       <p>Rogers was named in Steve Tandy's squad for the 2026 Six Nations. At 27, he is in the prime years of his career and one of the most dangerous finishers in Welsh rugby.</p>
       <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Tom_Rogers_20250419_174254.jpg" rel="noopener" target="_blank">Bearas</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener" target="_blank">CC BY-SA 4.0</a>, via Wikimedia Commons (cropped).</p>
@@ -248,7 +248,7 @@
     <div class="profile-header has-photo">
       <img class="profile-photo" src="images/players/rees-zammit.jpg" alt="Louis Rees-Zammit warming up for Wales" width="320" height="400" loading="lazy">
       <div class="profile-head-text">
-      <div class="profile-name">Louis Rees-Zammit</div>
+      <h3 class="profile-name">Louis Rees-Zammit</h3>
       <div class="profile-meta">
         <span class="tag">Wing</span>
         <span class="tag">Bristol Bears</span>
@@ -263,12 +263,13 @@
     </div></div>
     <div class="profile-body">
       <p>Louis Rees-Zammit is the biggest draw in Welsh rugby: a wing with genuine sprinter's pace and a story unlike any other player in the game. Born in Penarth on 2 February 2001, he went to The Cathedral School, Llandaff, played his youth rugby at Rhymney and Llandaff, and came through the Cardiff academy before moving to Hartpury College and Gloucester.</p>
-      <h3>Gloucester and the Lions</h3>
+      <h4>Gloucester and the Lions</h4>
       <p>In 2019 he became Gloucester's youngest ever Premiership player, aged just 18, and scored a hat-trick in his breakthrough season. He won his first Wales cap away to France in October 2020 and scored his first Test try against Georgia in the Autumn Nations Cup. In 2021 he toured South Africa with the British &amp; Irish Lions, scoring three tries in four appearances, including one just three minutes into his Lions debut.</p>
-      <h3>The NFL Adventure</h3>
+      <h4>The NFL Adventure</h4>
       <p>In January 2024 he stunned Welsh rugby by leaving the game to chase his dream of playing in the NFL through the International Player Pathway programme. He ran 4.43 seconds for the 40-yard dash at a pro day in Florida and signed for the Kansas City Chiefs in March 2024, playing in all three of their pre-season games as a running back and kick returner. When the Chiefs let him go in August 2024, the Jacksonville Jaguars signed him straight away and moved him to wide receiver. He spent the 2024 season on their practice squad and was signed again in February 2025, before announcing that summer that it was time to come home to rugby.</p>
-      <h3>Back in Red</h3>
+      <h4>Back in Red</h4>
       <p>Rees-Zammit joined Bristol Bears in August 2025 and was straight back in the Wales squad under Steve Tandy that autumn, coming off the bench against Argentina before starting against Japan. He played at full-back in the 31-17 win over Italy that ended Wales' long losing run in the <a href="articles.html#article20">2026 Six Nations</a>, and he is the player every Welsh fan wants to see with the ball in hand.</p>
+      <p><a href="louis-rees-zammit-profile.html" style="color:var(--gold);text-decoration:underline;">Read the full Louis Rees-Zammit profile</a></p>
       <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Louis_Rees-Zammit_March_2023.jpg" rel="noopener" target="_blank">stede64 (Stefano Delfrate)</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener" target="_blank">CC BY-SA 2.0</a>, via Wikimedia Commons (cropped).</p>
     </div>
   </div>
@@ -278,7 +279,7 @@
     <div class="profile-header has-photo">
       <img class="profile-photo" src="images/players/hawkins.jpg" alt="Joe Hawkins in a Wales shirt" width="320" height="400" loading="lazy">
       <div class="profile-head-text">
-      <div class="profile-name">Joe Hawkins</div>
+      <h3 class="profile-name">Joe Hawkins</h3>
       <div class="profile-meta">
         <span class="tag">Centre</span>
         <span class="tag">Scarlets</span>
@@ -293,9 +294,9 @@
     </div></div>
     <div class="profile-body">
       <p>Joe Hawkins is one of the most naturally talented young centres in Welsh rugby — a player who combines physical power with a footballing intelligence that belies his years. Born in Ystalyfera and raised in the Swansea Valley, Hawkins grew up playing his youth rugby at Pontardawe RFC before progressing through the Ospreys academy system.</p>
-      <h3>A Rapid Rise</h3>
+      <h4>A Rapid Rise</h4>
       <p>Hawkins made his professional debut for the Ospreys in Round 4 of the 2020-21 Pro14 against Zebre at just 18 years old. He is equally capable at inside centre and outside half — a versatility that makes him a uniquely valuable option for both club and country. Hawkins represented Wales at the 2020 Six Nations Under 20s Championship at just 17, later captaining the U20 side. Rugby runs in the family — his grandfather Brian represented Wales Youth in 1970.</p>
-      <h3>International Career and Return to Wales</h3>
+      <h4>International Career and Return to Wales</h4>
       <p>Hawkins made his senior Wales debut against Australia in November 2022, becoming one of the youngest centres to represent the national side in recent years. After a spell at Exeter Chiefs in the Premiership, he returned to Wales by signing for the Scarlets in March 2025 — a move that immediately restored his eligibility for national selection. He featured prominently in the <a href="articles.html#article20" style="color:var(--gold);text-decoration:underline;">2026 Six Nations</a> under Steve Tandy.</p>
       <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Joe_Hawkins_2023.jpg" rel="noopener" target="_blank">stede64 (Stefano Delfrate)</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener" target="_blank">CC BY-SA 2.0</a>, via Wikimedia Commons (cropped).</p>
     </div>
@@ -306,7 +307,7 @@
     <div class="profile-header has-photo">
       <img class="profile-photo" src="images/players/edwards.jpg" alt="Dan Edwards playing for Wales Under-20s" width="320" height="400" loading="lazy">
       <div class="profile-head-text">
-      <div class="profile-name">Dan Edwards</div>
+      <h3 class="profile-name">Dan Edwards</h3>
       <div class="profile-meta">
         <span class="tag">Fly-half</span>
         <span class="tag">Ospreys</span>
@@ -321,10 +322,11 @@
     </div></div>
     <div class="profile-body">
       <p>Dan Edwards is Welsh rugby's most exciting young fly-half in a generation — a player who combines a running game of real threat with the composure and kicking game to manage a match at the highest level. Born in Port Talbot and raised near Cwmavon RFC, Edwards came through the Ospreys system and has rapidly established himself as the number one choice at 10 for Wales.</p>
-      <h3>The Ospreys Breakthrough</h3>
+      <h4>The Ospreys Breakthrough</h4>
       <p>Edwards's rise through the Ospreys has been rapid. He benefited enormously from working alongside former Wales fly-half James Hook, now part of the Ospreys coaching staff, who helped develop the range and precision of his kicking game. His attacking ability — particularly his pace in broken field and ability to create from nothing — marked him out during the 2024-25 season as a genuine talent.</p>
-      <h3>Making the Wales No.10 Jersey His Own</h3>
+      <h4>Making the Wales No.10 Jersey His Own</h4>
       <p>Edwards made his senior Wales debut against France in the opening game of the 2025 Six Nations, coming off the bench. He earned his first start against Japan in July 2025 on the summer tour, marking the occasion with a 16-point haul including a try that helped end Wales's long losing run. He started games in the 2026 Six Nations against England, France and Ireland — wearing a jersey that has been carried by Barry John, Phil Bennett, Jonathan Davies and Dan Biggar before him. Edwards takes enormous pride in that legacy and is determined to do it justice.</p>
+      <p><a href="dan-edwards-profile.html" style="color:var(--gold);text-decoration:underline;">Read the full Dan Edwards profile</a></p>
       <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Dan_Edwards_LQ_2022.jpg" rel="noopener" target="_blank">Stefano Delfrate</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener" target="_blank">CC BY-SA 2.0</a>, via Wikimedia Commons (cropped). Taken in 2022 at a Wales Under-20s match.</p>
     </div>
   </div>
@@ -334,7 +336,7 @@
     <div class="profile-header has-photo">
       <img class="profile-photo" src="images/players/lake.jpg" alt="Dewi Lake playing for Wales" width="320" height="400" loading="lazy">
       <div class="profile-head-text">
-      <div class="profile-name">Dewi Lake — Captain</div>
+      <h3 class="profile-name">Dewi Lake — Captain</h3>
       <div class="profile-meta">
         <span class="tag">Hooker</span>
         <span class="tag">Gloucester</span>
@@ -350,11 +352,12 @@
     </div></div>
     <div class="profile-body">
       <p>Dewi Lake is the captain of Wales and one of the most respected hookers in the United Rugby Championship. Born in Bridgend on 16 May 1999, Lake is a fluent Welsh speaker who has come to embody the values and character that Welsh rugby holds most dear — competitiveness, physicality, and an uncompromising commitment to the jersey.</p>
-      <h3>From Back Row to Hooker</h3>
+      <h4>From Back Row to Hooker</h4>
       <p>Lake's journey to becoming Wales captain is an unusual one. He originally joined the Ospreys academy as a back row forward before being converted to hooker — a transition that, given his athleticism and carrying ability, proved to be an inspired decision. Before focusing on rugby, he also represented Wales as a schoolboy gymnast. He made his Ospreys debut in 2018 and has gone on to become the cornerstone of their set piece.</p>
-      <h3>Leading Wales</h3>
+      <h4>Leading Wales</h4>
       <p>Lake made his senior Wales debut against Ireland in the 2022 Six Nations and quickly established himself as a key figure in the national squad. He captained the Wales Under-20 side at the 2019 World Rugby U20 Championship, leading them to a famous 8-7 victory over New Zealand — only the second under-20 victory over the age-grade All Blacks. He was named Wales captain for the 2026 Six Nations by head coach Steve Tandy and led the side across all five matches.</p>
       <p><em>Note: Lake has signed for Gloucester ahead of the 2026-27 season following uncertainty over the future of the Ospreys region.</em></p>
+      <p><a href="dewi-lake-profile.html" style="color:var(--gold);text-decoration:underline;">Read the full Dewi Lake profile</a></p>
       <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:2025_Autumn_Nations_Series_Wales_vs_New_Zealand_20251122_162336_Dewi_Lake.jpg" rel="noopener" target="_blank">Bearas</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener" target="_blank">CC BY-SA 4.0</a>, via Wikimedia Commons (cropped).</p>
     </div>
   </div>
@@ -364,7 +367,7 @@
     <div class="profile-header has-photo">
       <img class="profile-photo" src="images/players/carter.jpg" alt="Ben Carter in a Wales shirt" width="320" height="400" loading="lazy">
       <div class="profile-head-text">
-      <div class="profile-name">Ben Carter</div>
+      <h3 class="profile-name">Ben Carter</h3>
       <div class="profile-meta">
         <span class="tag">Lock</span>
         <span class="tag">Dragons RFC</span>
@@ -379,9 +382,9 @@
     </div></div>
     <div class="profile-body">
       <p>Ben Carter is one of the most imposing locks in Welsh rugby — a towering second row of nearly 6ft 6in who combines physical dominance with a level of mobility and skill that makes him a genuine presence across all facets of the game. Born on 23 January 2001, Carter has already captained Wales at Under 18 and Under 19 level and was compared to Alun Wyn Jones by Wales coach Wayne Pivac when he first broke into the senior squad.</p>
-      <h3>Dragons Stalwart</h3>
+      <h4>Dragons Stalwart</h4>
       <p>Carter made his Dragons debut in Round 4 of the 2020-21 Pro14 against Munster and has been one of the most consistent performers at Rodney Parade ever since. He was named Dragons co-captain for both the 2024-25 and 2025-26 seasons — a mark of the respect he commands within the squad. By the end of the 2022-23 season, at just 22 years old, he had made 48 appearances for his home region and was named the club's Young Player of the Season.</p>
-      <h3>Wales International</h3>
+      <h4>Wales International</h4>
       <p>Carter made his senior Wales debut in the 68-12 win over Canada in the 2021 summer internationals, being named man of the match on his debut — an astonishing start to his international career. He has since been a regular in the Wales squad, earning three starts in the 2026 Six Nations including the victory over Italy. He was named in the Wales squad to tour Japan in the summer of 2025. At 25 and standing at 197cm, Carter is set to be a cornerstone of the Wales pack for years to come.</p>
       <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Ben_Carter_v_South_Africa_2023.jpg" rel="noopener" target="_blank">Jamcar67</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener" target="_blank">CC0</a>, via Wikimedia Commons (cropped).</p>
     </div>
@@ -392,7 +395,7 @@
     <div class="profile-header has-photo">
       <img class="profile-photo" src="images/players/morgan.jpg" alt="Jac Morgan in a Wales shirt" width="320" height="400" loading="lazy">
       <div class="profile-head-text">
-      <div class="profile-name">Jac Morgan</div>
+      <h3 class="profile-name">Jac Morgan</h3>
       <div class="profile-meta">
         <span class="tag">Flanker</span>
         <span class="tag">Gloucester</span>
@@ -407,10 +410,11 @@
     </div></div>
     <div class="profile-body">
       <p>Jac Morgan is one of the best back-rowers Wales has produced in years, a flanker famous for his work at the breakdown and his relentless energy. Born on 21 January 2000 in Sketty, Swansea, he grew up in Brynamman and first played his rugby at Cwmtwrch RFC.</p>
-      <h3>The Long Way Round</h3>
+      <h4>The Long Way Round</h4>
       <p>Morgan's route to the top was not a straight line. He spent two years working as an apprentice mechanical engineer before getting his chance in professional rugby. He played for Aberavon in the semi-professional game, came through at the Scarlets, and joined the Ospreys in 2021. He moved to Gloucester ahead of the 2026-27 season.</p>
-      <h3>Wales and the Lions</h3>
+      <h4>Wales and the Lions</h4>
       <p>Morgan made his Wales debut in 2022 and has captained his country. In 2025 he toured Australia with the British &amp; Irish Lions, coming off the bench in the second and third Tests and scoring a try in the final Test in Sydney. He can play at openside, blindside and number 8, and he is one of the first names Wales fans want to see on the team sheet.</p>
+      <p><a href="jac-morgan-profile.html" style="color:var(--gold);text-decoration:underline;">Read the full Jac Morgan profile</a></p>
       <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Jac_Morgan_2023.jpg" rel="noopener" target="_blank">stede64 (Stefano Delfrate)</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="noopener" target="_blank">CC BY-SA 2.0</a>, via Wikimedia Commons (cropped).</p>
     </div>
   </div>
@@ -420,7 +424,7 @@
     <div class="profile-header has-photo">
       <img class="profile-photo" src="images/players/wainwright.jpg" alt="Aaron Wainwright playing for the Dragons" width="320" height="400" loading="lazy">
       <div class="profile-head-text">
-      <div class="profile-name">Aaron Wainwright</div>
+      <h3 class="profile-name">Aaron Wainwright</h3>
       <div class="profile-meta">
         <span class="tag">Number 8</span>
         <span class="tag">Leicester Tigers</span>
@@ -435,12 +439,13 @@
     </div></div>
     <div class="profile-body">
       <p>Aaron Wainwright is one of the most experienced and important players in the current Wales squad — a Number 8 of genuine international quality who has represented his country over 62 times and remains one of the most dangerous ball-carriers in the northern hemisphere. Born in Newport on 25 September 1997, Wainwright's path to rugby was far from straightforward.</p>
-      <h3>From Football to Rugby</h3>
+      <h4>From Football to Rugby</h4>
       <p>As a teenager, Wainwright was talented enough at football to be on the books of Cardiff City from Under 9 to Under 16 level and was included in the Wales Under 16 football squad. It was only when rugby took over that his extraordinary athletic gifts found their true home. He made his Dragons debut in 2017 after playing for Newport RFC and by May 2019 had won the Coaches', Players' and Supporters' Player of the Year awards at the region in the same season — a clean sweep that underlined his rapid rise.</p>
-      <h3>World Cup Hero and International Leader</h3>
+      <h4>World Cup Hero and International Leader</h4>
       <p>Wainwright scored a try in Wales's dramatic 20-19 victory over France in the 2019 Rugby World Cup quarter-final at Oita Stadium — one of the defining moments of Welsh rugby in recent years. He was named Mastercard Player of the Match. He went on to contribute to Wales's 2021 Six Nations title and has been a first-choice Number 8 under multiple head coaches.</p>
       <p>In the <a href="articles.html#article20" style="color:var(--gold);text-decoration:underline;">2026 Six Nations</a>, Wainwright started all five matches and made 48 carries across the tournament — bettered only by England's Ben Earl among all players. His power across the gainline and exceptional work rate without the ball remain the foundations of his game. He has signed for Leicester Tigers ahead of the 2026-27 season but, with over 62 caps, comfortably exceeds the 25-cap threshold to remain eligible for Wales while playing outside the country.</p>
       <p>Wainwright was named the Welsh Rugby Writers' Association Wales Men's Player of the Year for 2023-24 and has twice been voted Dragons Players' Player of the Year. He is one of Wales's most crucial players.</p>
+      <p><a href="aaron-wainwright-profile.html" style="color:var(--gold);text-decoration:underline;">Read the full Aaron Wainwright profile</a></p>
       <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Aaron_Wainwright_20250419_173900.jpg" rel="noopener" target="_blank">Bearas</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener" target="_blank">CC BY-SA 4.0</a>, via Wikimedia Commons (cropped).</p>
     </div>
   </div>
