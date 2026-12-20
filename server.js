@@ -58,13 +58,13 @@ app.get('/api/fixtures', async (req, res) => {
 // URC table is kept by hand: the data provider returns an old Pro14 table.
 // Update asOf, nextRound and the rows after each round (rows are in league order).
 const URC_TABLE = {
-  asOf: 'Round 6 (5 December 2026)',
-  nextRound: '2026-12-18T19:45:00Z', // first kick-off of the next round
+  asOf: 'Round 7 (19 December 2026)',
+  nextRound: '2026-12-26T15:00:00Z', // first kick-off of the next round
   rows: [ // team, played, won, drawn, lost, points difference, points
-    ['Glasgow Warriors',6,4,2,0,36,25], ['Sharks',6,5,0,1,47,24], ['Edinburgh',6,5,0,1,33,24], ['Leinster',6,4,0,2,106,23],
-    ['Bulls',6,4,0,2,99,22], ['Stormers',6,4,0,2,51,22], ['Connacht',6,3,0,3,-42,15], ['Dragons',6,2,1,3,4,15],
-    ['Munster',6,2,1,3,1,15], ['Cardiff Rugby',6,3,0,3,-4,14], ['Lions',6,3,0,3,-46,14], ['Ulster',6,1,2,3,-29,14],
-    ['Benetton',6,1,2,3,11,13], ['Ospreys',6,2,0,4,-73,11], ['Scarlets',6,1,0,5,-67,10], ['Zebre',6,0,0,6,-127,2]
+    ['Leinster',7,5,0,2,131,28], ['Stormers',7,5,0,2,93,27], ['Bulls',7,5,0,2,108,26], ['Edinburgh',7,5,0,2,30,26],
+    ['Glasgow Warriors',7,4,2,1,11,25], ['Sharks',7,5,0,2,38,24], ['Connacht',7,4,0,3,-39,20], ['Cardiff Rugby',7,4,0,3,7,19],
+    ['Munster',7,3,1,3,11,19], ['Ulster',7,2,2,3,7,19], ['Benetton',7,2,2,3,15,17], ['Dragons',7,2,1,4,-7,15],
+    ['Lions',7,3,0,4,-88,14], ['Ospreys',7,2,0,5,-109,11], ['Scarlets',7,1,0,6,-77,10], ['Zebre',7,0,0,7,-131,3]
   ]
 };
 app.get('/api/standings', (req, res) => {
