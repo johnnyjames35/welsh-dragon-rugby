@@ -1,5 +1,15 @@
 User-agent: *
 Allow: /
 Disallow: /api/
+Allow: /api/fixtures
+Allow: /api/team-fixtures
+Allow: /api/wales-fixtures
+Allow: /api/standings
+Allow: /api/sixnations
+Allow: /api/stars
+Allow: /api/signings
+Allow: /api/news
+Allow: /api/wales-squad
+Allow: /api/quiz
 
 Sitemap: https://welshdragonrugby.co.uk/sitemap.xml
