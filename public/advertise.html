@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advertise | Welsh Dragon Rugby</title>
+<meta name="description" content="Sponsor Welsh Dragon Rugby. Founding sponsor from £50 a month: logo, link and homepage panel for Welsh rugby supporters."/>
+<link rel="canonical" href="https://welshdragonrugby.co.uk/advertise.html"/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy-dark: var(--brand-navy); --navy-mid: var(--brand-navy-raised); --navy-light: var(--brand-slate);
+    --gold: var(--brand-gold); --gold-light: var(--brand-gold-light);
+    --text: #e8e8e8; --text-muted: var(--brand-muted);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background-color: var(--navy-dark); color: var(--text); font-family: 'DM Sans', sans-serif; font-weight: 300; line-height: 1.8; }
+
+  header { background: var(--navy-mid); border-bottom: 2px solid var(--gold); padding: 16px 20px; display: flex; align-items: center; gap: 14px; }
+  .logo-shield { width: 46px; height: 46px; border-radius: 8px; background: linear-gradient(135deg, var(--brand-gold), var(--brand-gold-light)); display: flex; align-items: center; justify-content: center; font-family: 'Cinzel', serif; font-size: 11px; font-weight: 900; color: var(--brand-navy); letter-spacing: 1px; flex-shrink: 0; box-shadow: 0 2px 8px rgba(0,0,0,0.4); text-decoration: none; }
+  .logo-text .site-name { font-family: 'Cinzel', serif; font-size: 20px; font-weight: 900; color: var(--gold); letter-spacing: 1px; }
+  .logo-text p { font-size: 11px; color: var(--brand-slate); margin-top: 3px; }
+
+  nav { background: var(--navy-mid); display: flex; overflow-x: auto; border-top: 1px solid rgba(212,180,119,0.2); }
+  nav a { color: var(--text); background: none; border: none; border-bottom: 3px solid transparent; padding: 12px 20px; font-size: 13px; font-family: 'DM Sans', sans-serif; font-weight: 600; white-space: nowrap; opacity: 0.6; transition: all 0.2s; text-decoration: none; display: block; }
+  nav a:hover { opacity: 1; color: var(--gold-light); }
+  nav a.active { opacity: 1; border-bottom-color: var(--gold); color: var(--gold-light); }
+
+  .hero { background: linear-gradient(135deg, var(--navy-mid), var(--navy-dark)); border-bottom: 2px solid rgba(212,180,119,0.2); padding: 50px 20px; text-align: center; }
+  .hero-badge { display: inline-block; background: var(--gold); color: var(--navy-dark); font-family: 'Cinzel', serif; font-size: 10px; font-weight: 900; letter-spacing: 0.15em; padding: 4px 14px; border-radius: 2px; margin-bottom: 16px; text-transform: uppercase; }
+  .hero h1 { font-family: 'Cinzel', serif; font-size: clamp(28px, 5vw, 44px); font-weight: 900; color: var(--gold); margin-bottom: 12px; }
+  .hero p { font-size: 15px; color: var(--text); max-width: 600px; margin: 0 auto; line-height: 1.7; opacity: 0.85; }
+
+  main { max-width: 860px; margin: 0 auto; padding: 40px 20px 60px; }
+
+  .founder-card { background: var(--navy-mid); border: 1px solid rgba(212,180,119,0.25); border-left: 4px solid var(--gold); border-radius: 8px; padding: 28px 32px; margin-bottom: 40px; }
+  .founder-card h2 { font-family: 'Cinzel', serif; font-size: 18px; color: var(--gold); margin-bottom: 16px; }
+  .founder-card p { color: var(--text-muted); font-size: 15px; margin-bottom: 14px; line-height: 1.8; }
+  .founder-card p:last-child { margin-bottom: 0; }
+  .founder-card strong { color: var(--text); }
+
+  .section { margin-bottom: 36px; }
+  .section h2 { font-family: 'Cinzel', serif; font-size: 16px; color: var(--gold-light); letter-spacing: 0.04em; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid rgba(212,180,119,0.15); }
+  .section p { color: var(--text-muted); font-size: 15px; margin-bottom: 12px; line-height: 1.8; }
+  .section ul { color: var(--text-muted); margin: 0.5rem 0 1rem 1.5rem; font-size: 15px; }
+  .section ul li { margin-bottom: 6px; }
+
+  .teams-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 16px 0; }
+  .team-card { background: var(--navy-mid); border: 1px solid var(--navy-light); border-top: 2px solid var(--gold); padding: 16px 12px; border-radius: 6px; text-align: center; }
+  .team-card .team-name { font-family: 'Cinzel', serif; font-size: 13px; color: var(--gold-light); }
+
+  .passion-quote { background: linear-gradient(135deg, var(--navy-mid), var(--navy-dark)); border: 1px solid rgba(212,180,119,0.2); border-left: 4px solid var(--gold); border-radius: 0 8px 8px 0; padding: 20px 28px; margin: 28px 0; font-family: 'Cinzel', serif; font-size: 14px; color: var(--gold-light); line-height: 1.9; }
+
+  a { color: var(--gold); text-decoration: none; }
+  a:hover { color: var(--gold-light); text-decoration: underline; }
+
+  footer { background: var(--navy-mid); border-top: 2px solid var(--gold); padding: 32px 20px; text-align: center; margin-top: 20px; }
+  .footer-logo { font-family: 'Cinzel', serif; font-size: 20px; font-weight: 900; color: var(--gold); margin-bottom: 8px; }
+  footer p { font-size: 13px; color: var(--brand-slate); }
+  footer a { color: var(--gold); text-decoration: none; }
+
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:16px 0}
+  .stat{background:var(--navy-mid);border:1px solid var(--navy-light);border-top:2px solid var(--gold);border-radius:6px;padding:16px;text-align:center}
+  .stat .n{font-family:'Cinzel',serif;font-size:30px;font-weight:900;color:var(--gold)}
+  .stat .l{font-size:12px;color:var(--text-muted)}
+  .pkgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:16px 0}
+  .pkg{background:var(--navy-mid);border:1px solid rgba(212,180,119,0.25);border-radius:8px;padding:22px}
+  .pkg.hot{border-color:var(--gold);border-left:4px solid var(--gold)}
+  .pkg h3{font-family:'Cinzel',serif;font-size:16px;color:var(--gold-light);margin-bottom:6px}
+  .pkg .price{font-family:'Cinzel',serif;font-size:28px;font-weight:900;color:var(--gold)}
+  .pkg .price small{font-size:12px;color:var(--text-muted);font-weight:400;font-family:'DM Sans',sans-serif}
+  .pkg .min{font-size:12px;color:var(--text-muted);margin-bottom:10px}
+  .pkg ul{margin:0 0 0 1.2rem;font-size:14px;color:var(--text-muted)}
+  .pkg li{margin-bottom:6px}
+  .offer{background:linear-gradient(135deg,var(--navy-mid),var(--navy-dark));border:1px solid rgba(212,180,119,0.2);border-left:4px solid var(--gold);border-radius:0 8px 8px 0;padding:18px 24px;margin:14px 0;font-size:15px;color:var(--text)}
+  .cta{display:inline-block;background:var(--gold);color:var(--navy-dark);font-family:'Cinzel',serif;font-weight:900;letter-spacing:.05em;padding:12px 22px;border-radius:4px;margin-top:8px}
+  .cta:hover{background:var(--gold-light);color:var(--navy-dark);text-decoration:none}
+</style>
+  <link rel="stylesheet" href="/theme.css">
+  <!-- share-tags -->
+  <meta property="og:site_name" content="Welsh Dragon Rugby"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Advertise | Welsh Dragon Rugby"/>
+  <meta property="og:url" content="https://welshdragonrugby.co.uk/advertise.html"/>
+  <meta property="og:image" content="https://welshdragonrugby.co.uk/images/share/wdr-share-1200x630.png"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:image:alt" content="Welsh Dragon Rugby: Wales fixtures, results, squads and match reports"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Advertise | Welsh Dragon Rugby"/>
+  <meta name="twitter:image" content="https://welshdragonrugby.co.uk/images/share/wdr-share-1200x630.png"/>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9847591488324095" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="logo-shield">WDR</a>
+  <div class="logo-text">
+    <div class="site-name">Welsh Dragon Rugby</div>
+    <p>Live scores · Fixtures · Tables</p>
+  </div>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="index.html#wales">Wales</a>
+  <a href="index.html#scarlets">Scarlets</a>
+  <a href="index.html#ospreys">Ospreys</a>
+  <a href="index.html#cardiff">Cardiff Rugby</a>
+  <a href="index.html#dragons">Dragons</a>
+  <a href="articles.html">Articles</a>
+  <a href="six-nations-2027-wales-fixtures.html">Six Nations</a>
+  <a href="search.html">Search</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="hero">
+  <div class="hero-badge">Sponsorship</div>
+  <h1>Advertise on Welsh Dragon Rugby</h1>
+  <p>Put your business in front of Welsh rugby supporters. Simple packages for local businesses.</p>
+</div>
+
+<main>
+
+  <div class="section">
+    <h2>Why sponsor Welsh Dragon Rugby</h2>
+    <p>Welsh Dragon Rugby is an independent supporter site covering Wales, the four regions, the Six Nations, the URC and the Champions Cup. It is written in Wales by a lifelong fan. Your business sits next to the sport your customers care about, with a clearly marked sponsor label and a link to your website.</p>
+    <div class="stats">
+      <div class="stat"><div class="n">445</div><div class="l">visitors in the last 28 days</div></div>
+      <div class="stat"><div class="n">669</div><div class="l">page views in the last 28 days</div></div>
+    </div>
+    <p style="font-size:12px">Source: Google Analytics, 23 November to 20 December 2026. Visitors are active users.</p>
+  </div>
+
+  <div class="section">
+    <h2>Sponsorship packages</h2>
+    <div class="pkgs">
+      <div class="pkg hot"><h3>Founding Sponsor</h3><div class="price">£50<small> / month</small></div><div class="min">3-month minimum &middot; rate locked for 12 months</div>
+        <ul><li>Logo and link in the footer of every page</li><li>"Proudly supported by" panel on the homepage</li></ul></div>
+      <div class="pkg"><h3>Featured Sponsor</h3><div class="price">£90<small> / month</small></div><div class="min">3-month minimum</div>
+        <ul><li>Everything in Founding</li><li>Banner at the top of the main fixtures and results pages</li><li>Priority position among sponsors</li></ul></div>
+      <div class="pkg"><h3>Article Sponsor</h3><div class="price">£40<small> one-off</small></div><div class="min">One article</div>
+        <ul><li>"Sponsored by" line, logo and link on one match preview or report</li></ul></div>
+    </div>
+    <div class="offer"><strong>Launch offer:</strong> the first three sponsors pay half price for their first month (£25 Founding, £45 Featured), so you can see real visitors before paying in full.</div>
+    <div class="offer"><strong>Both sites:</strong> take the same package on Welsh Dragon Rugby and our sister site <a href="https://cymrufootball.co.uk/advertise.html">Cymru Football</a> and get 15% off the combined price.</div>
+  </div>
+
+  <div class="section">
+    <h2>How it works</h2>
+    <ul>
+      <li>Email us your chosen package, your logo and your website address.</li>
+      <li>We set it up within a few working days and send you a link to check it.</li>
+      <li>You receive a monthly invoice from Big Bulldog UK Ltd. After the minimum term, cancel any time with 30 days' notice.</li>
+    </ul>
+    <p>Welsh Dragon Rugby is an independent fan site and is not affiliated with the Welsh Rugby Union or any regional club. Sponsors are clearly labelled as sponsors.</p>
+    <a class="cta" href="mailto:hello@welshdragonrugby.co.uk?subject=Advertising">Email us about advertising</a>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-logo">Welsh Dragon Rugby</div>
+  <p>Independent Welsh rugby coverage &middot; <a href="index.html">welshdragonrugby.co.uk</a></p>
+  <p style="margin-top:8px;"><a href="privacy-policy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="cookie-policy.html">Cookie Policy</a> &middot; <a href="editorial-standards.html">Editorial Standards</a> &middot; <a href="contact.html">Contact</a></p>
+</footer>
+
+</body>
+</html>
